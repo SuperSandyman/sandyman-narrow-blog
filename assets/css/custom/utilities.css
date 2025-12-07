@@ -1,0 +1,8 @@
+/* カスタムユーティリティクラス */
+.max-w-\[12rem\] {
+  max-width: 12rem;
+}
+
+.object-left {
+  object-position: left;
+}
