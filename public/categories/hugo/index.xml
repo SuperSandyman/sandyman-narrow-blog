@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Hugo on Sandyマンのブログ</title>
+    <link>http://localhost:1313/categories/hugo/</link>
+    <description>Recent content in Hugo on Sandyマンのブログ</description>
+    <generator>Hugo</generator>
+    <language>ja-jp</language>
+    <lastBuildDate>Mon, 24 Apr 2023 00:00:00 +0000</lastBuildDate>
+    <atom:link href="http://localhost:1313/categories/hugo/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Hugoのindex.xmlに一部記事が登録されないようにしてみた</title>
+      <link>http://localhost:1313/posts/hugo%E3%81%AEindex.xml%E3%81%AB%E4%B8%80%E9%83%A8%E8%A8%98%E4%BA%8B%E3%81%8C%E7%99%BB%E9%8C%B2%E3%81%95%E3%82%8C%E3%81%AA%E3%81%84%E3%82%88%E3%81%86%E3%81%AB%E3%81%97%E3%81%A6%E3%81%BF%E3%81%9F/</link>
+      <pubDate>Mon, 24 Apr 2023 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/hugo%E3%81%AEindex.xml%E3%81%AB%E4%B8%80%E9%83%A8%E8%A8%98%E4%BA%8B%E3%81%8C%E7%99%BB%E9%8C%B2%E3%81%95%E3%82%8C%E3%81%AA%E3%81%84%E3%82%88%E3%81%86%E3%81%AB%E3%81%97%E3%81%A6%E3%81%BF%E3%81%9F/</guid>
+      <description>&lt;p&gt;皆さんこんにちは。Sandyマンです。Hugoのindex.xmlに一部記事が登録されないようにしてみたので方法を残そうと思います。&lt;/p&gt;&#xA;&lt;h2 id=&#34;結論&#34;&gt;結論&lt;/h2&gt;&#xA;&lt;p&gt;rss.xmlのここを変える。&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>【WordPress卒業】HugoとVercelを使って安くて速いブログを作る</title>
+      <link>http://localhost:1313/posts/wordpress%E5%8D%92%E6%A5%ADhugo%E3%81%A8vercel%E3%82%92%E4%BD%BF%E3%81%A3%E3%81%A6%E5%AE%89%E3%81%8F%E3%81%A6%E9%80%9F%E3%81%84%E3%83%96%E3%83%AD%E3%82%B0%E3%82%92%E4%BD%9C%E3%82%8B/</link>
+      <pubDate>Tue, 13 Sep 2022 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/wordpress%E5%8D%92%E6%A5%ADhugo%E3%81%A8vercel%E3%82%92%E4%BD%BF%E3%81%A3%E3%81%A6%E5%AE%89%E3%81%8F%E3%81%A6%E9%80%9F%E3%81%84%E3%83%96%E3%83%AD%E3%82%B0%E3%82%92%E4%BD%9C%E3%82%8B/</guid>
+      <description>&lt;p&gt;皆さんこんにちは、Sandyマンです！&lt;/p&gt;&#xA;&lt;p&gt;突然ですが、皆さんは「ブログを作りたい」と思ったことはありませんか？（唐突）ありますよね？？ですが、WordPressで作ると、ドメイン代＋サーバー代がかかってしまいます&amp;hellip;。そんなときの救世主がそう、&lt;strong&gt;静的サイトジェネレータ&lt;/strong&gt;です！&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

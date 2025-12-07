@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>ビルド on Sandyマンのブログ</title>
+    <link>http://localhost:1313/tags/%E3%83%93%E3%83%AB%E3%83%89/</link>
+    <description>Recent content in ビルド on Sandyマンのブログ</description>
+    <generator>Hugo</generator>
+    <language>ja-jp</language>
+    <lastBuildDate>Tue, 28 Mar 2023 00:00:00 +0000</lastBuildDate>
+    <atom:link href="http://localhost:1313/tags/%E3%83%93%E3%83%AB%E3%83%89/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>【備忘録】UbuntuでLinuxカーネルをビルドしてみたときの手順</title>
+      <link>http://localhost:1313/posts/%E5%82%99%E5%BF%98%E9%8C%B2ubuntu%E3%81%A7linux%E3%82%AB%E3%83%BC%E3%83%8D%E3%83%AB%E3%82%92%E3%83%93%E3%83%AB%E3%83%89%E3%81%97%E3%81%A6%E3%81%BF%E3%81%9F%E3%81%A8%E3%81%8D%E3%81%AE%E6%89%8B%E9%A0%86/</link>
+      <pubDate>Tue, 28 Mar 2023 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/%E5%82%99%E5%BF%98%E9%8C%B2ubuntu%E3%81%A7linux%E3%82%AB%E3%83%BC%E3%83%8D%E3%83%AB%E3%82%92%E3%83%93%E3%83%AB%E3%83%89%E3%81%97%E3%81%A6%E3%81%BF%E3%81%9F%E3%81%A8%E3%81%8D%E3%81%AE%E6%89%8B%E9%A0%86/</guid>
+      <description>&lt;h2 id=&#34;はじめに&#34;&gt;はじめに&lt;/h2&gt;&#xA;&lt;p&gt;自分でLinuxカーネルをビルドしてみたときの手順などをまとめてみました。結構苦戦したので残しておきます。&lt;/p&gt;&#xA;&lt;h2 id=&#34;実行環境&#34;&gt;実行環境&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Ubuntu 22.04.1 LTS (Linux.5.15)&lt;/li&gt;&#xA;&lt;li&gt;ThinkPad X1Carbon Gen10&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;手順&#34;&gt;手順&lt;/h2&gt;&#xA;&lt;p&gt;sources.list内のdeb-srcをコメントアウトする。（#を外す）&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

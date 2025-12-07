@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>時事ネタ on Sandyマンのブログ</title>
+    <link>http://localhost:1313/tags/%E6%99%82%E4%BA%8B%E3%83%8D%E3%82%BF/</link>
+    <description>Recent content in 時事ネタ on Sandyマンのブログ</description>
+    <generator>Hugo</generator>
+    <language>ja-jp</language>
+    <lastBuildDate>Mon, 03 Oct 2022 00:00:00 +0000</lastBuildDate>
+    <atom:link href="http://localhost:1313/tags/%E6%99%82%E4%BA%8B%E3%83%8D%E3%82%BF/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>本当にAIでフェイクの画像を生成することができるのか？Pythonで試してみた！</title>
+      <link>http://localhost:1313/posts/%E6%9C%AC%E5%BD%93%E3%81%ABai%E3%81%A7%E3%83%95%E3%82%A7%E3%82%A4%E3%82%AF%E3%81%AE%E7%94%BB%E5%83%8F%E3%82%92%E7%94%9F%E6%88%90%E3%81%99%E3%82%8B%E3%81%93%E3%81%A8%E3%81%8C%E3%81%A7%E3%81%8D%E3%82%8B%E3%81%AE%E3%81%8Bpython%E3%81%A7%E8%A9%A6%E3%81%97%E3%81%A6%E3%81%BF%E3%81%9F/</link>
+      <pubDate>Mon, 03 Oct 2022 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/%E6%9C%AC%E5%BD%93%E3%81%ABai%E3%81%A7%E3%83%95%E3%82%A7%E3%82%A4%E3%82%AF%E3%81%AE%E7%94%BB%E5%83%8F%E3%82%92%E7%94%9F%E6%88%90%E3%81%99%E3%82%8B%E3%81%93%E3%81%A8%E3%81%8C%E3%81%A7%E3%81%8D%E3%82%8B%E3%81%AE%E3%81%8Bpython%E3%81%A7%E8%A9%A6%E3%81%97%E3%81%A6%E3%81%BF%E3%81%9F/</guid>
+      <description>&lt;p&gt;皆さんこんにちは！Sandyマンです！&lt;/p&gt;&#xA;&lt;p&gt;先日の静岡県の水害、こんなツイートが拡散されました。&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

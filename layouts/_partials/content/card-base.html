@@ -1,0 +1,163 @@
+{{/* カスタマイズ版: 文章カード基本コンポーネント - 画像なしでもいい感じになるように調整
+  @context {page} .page 文章ページオブジェクト
+*/}}
+
+{{ $page := .page }}
+
+{{/* 画像処理 */}}
+{{- $hasCover := false -}}
+{{- $coverImage := "" -}}
+
+{{- if $page.Params.cover -}}
+  {{- $hasCover = true -}}
+  {{- partial "content/image-processor.html" (dict
+    "context" $page
+    "src" $page.Params.cover
+    "enablePlaceholder" false
+    "outputType" "data"
+  ) -}}
+  {{- $coverImage = $page.Scratch.Get "imageUrl" -}}
+{{- end -}}
+
+{{- $summaryContent := "" -}}
+{{- if $page.Params.summary -}}
+  {{- $summaryContent = $page.Params.summary -}}
+{{- else if $page.Params.description -}}
+  {{- $summaryContent = $page.Params.description -}}
+{{- else if $page.Summary -}}
+  {{- $summaryContent = $page.Summary | plainify | truncate 140 -}}
+{{- end -}}
+
+{{/* 記事カード */}}
+<article class="group">
+  <a href="{{ $page.RelPermalink }}" class="block">
+    {{- if $hasCover -}}
+    {{/* 画像ありの場合: 従来のレイアウト */}}
+    <div class="bg-card border-border hover:bg-primary/5 hover:border-primary/20 focus:ring-primary/20 relative flex flex-col overflow-hidden rounded-xl border transition-all duration-300 ease-out hover:-translate-y-1 hover:scale-[1.02] hover:shadow-lg focus:ring-2 focus:outline-none">
+      <!-- モバイル: 上部にカバー画像 -->
+      <div class="block md:hidden">
+        <div class="aspect-[2/1] overflow-hidden">
+          <img
+            src="{{ $coverImage }}"
+            alt="{{ $page.Title }}"
+            class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
+            loading="lazy" />
+        </div>
+      </div>
+
+      <!-- デスクトップ: 右側にカバー画像 -->
+      <div class="absolute top-0 right-0 hidden h-full w-80 transition-opacity duration-300 group-hover:opacity-90 md:block">
+        <div class="h-full w-full">
+          <img
+            src="{{ $coverImage }}"
+            alt="{{ $page.Title }}"
+            class="h-full w-full object-cover"
+            loading="lazy" />
+        </div>
+      </div>
+
+      <!-- デスクトップ: ホバー時のグラデーションオーバーレイ -->
+      <div class="absolute top-0 right-0 hidden h-full w-80 opacity-0 transition-opacity duration-300 group-hover:opacity-100 md:block bg-gradient-to-l from-primary/5"></div>
+
+      <!-- 記事コンテンツエリア -->
+      <div class="relative z-10 flex flex-1 flex-col p-6 md:pr-[21rem]">
+        <!-- 記事タイトル -->
+        <h3 class="text-foreground group-hover:text-primary mb-4 text-lg font-semibold leading-tight transition-colors duration-200">
+          {{ $page.Title }}
+        </h3>
+
+        <!-- 記事概要 -->
+        {{ if $summaryContent }}
+          <p class="text-muted-foreground mb-4 text-sm leading-relaxed">
+            {{ $summaryContent }}
+          </p>
+        {{ end }}
+
+        <!-- メタ情報 -->
+        <div class="mt-auto text-sm text-muted-foreground">
+          <!-- 日時情報 -->
+          <div class="flex items-center gap-3">
+            <div class="flex items-center gap-1.5">
+              {{ partial "features/icon.html" (dict "name" "calendar" "size" "sm" "ariaLabel" (i18n "post.published_on")) }}
+              <time datetime="{{ $page.Date.Format "2006-01-02" }}" class="font-medium">
+                {{ $page.Date.Format (i18n "time.date_format" | default "2006年01月02日") }}
+              </time>
+            </div>
+            {{ if $page.ReadingTime }}
+              <div class="flex items-center gap-1.5">
+                {{ partial "features/icon.html" (dict "name" "clock" "size" "sm" "ariaLabel" (i18n "post.reading_time")) }}
+                <span class="font-medium">{{ $page.ReadingTime }} {{ i18n "time.minute" | default "min" }}</span>
+              </div>
+            {{ end }}
+          </div>
+
+          <!-- タグ -->
+          {{ if isset $page.Params "tags" }}
+            <div class="flex flex-wrap items-center gap-1.5 mt-2">
+              {{ range $tag := $page.Params.tags }}
+                <span class="bg-muted/50 border-muted/30 flex items-center gap-1 rounded-md border px-2 py-1">
+                  <span class="font-medium">{{ $tag }}</span>
+                </span>
+              {{ end }}
+            </div>
+          {{ end }}
+        </div>
+      </div>
+    </div>
+    {{- else -}}
+    {{/* 画像なしの場合: シンプルなテキストのみのカード */}}
+    <div class="bg-card border-border hover:bg-primary/5 hover:border-primary/20 focus:ring-primary/20 relative flex flex-col overflow-hidden rounded-xl border transition-all duration-300 ease-out hover:-translate-y-1 hover:scale-[1.02] hover:shadow-lg focus:ring-2 focus:outline-none">
+      <!-- 左側にアクセントライン -->
+      <div class="absolute left-0 top-0 bottom-0 w-1 bg-gradient-to-b from-primary/60 via-primary/30 to-transparent rounded-l-xl"></div>
+      
+      <!-- 記事コンテンツエリア -->
+      <div class="relative z-10 flex flex-1 flex-col p-6 pl-5">
+        <!-- 記事タイトル -->
+        <h3 class="text-foreground group-hover:text-primary mb-3 text-xl font-bold leading-tight transition-colors duration-200">
+          {{ $page.Title }}
+        </h3>
+
+        <!-- 記事概要 -->
+        {{ if $summaryContent }}
+          <p class="text-muted-foreground mb-4 text-sm leading-relaxed line-clamp-2">
+            {{ $summaryContent }}
+          </p>
+        {{ end }}
+
+        <!-- メタ情報 -->
+        <div class="mt-auto text-sm text-muted-foreground">
+          <!-- 日時情報 -->
+          <div class="flex items-center gap-4">
+            <div class="flex items-center gap-1.5">
+              {{ partial "features/icon.html" (dict "name" "calendar" "size" "sm" "ariaLabel" (i18n "post.published_on")) }}
+              <time datetime="{{ $page.Date.Format "2006-01-02" }}" class="font-medium">
+                {{ $page.Date.Format (i18n "time.date_format" | default "2006年01月02日") }}
+              </time>
+            </div>
+            {{ if $page.ReadingTime }}
+              <div class="flex items-center gap-1.5">
+                {{ partial "features/icon.html" (dict "name" "clock" "size" "sm" "ariaLabel" (i18n "post.reading_time")) }}
+                <span class="font-medium">{{ $page.ReadingTime }} {{ i18n "time.minute" | default "min" }}</span>
+              </div>
+            {{ end }}
+          </div>
+
+          <!-- タグ -->
+          {{ if isset $page.Params "tags" }}
+            <div class="flex flex-wrap items-center gap-1.5 mt-3">
+              {{ range first 3 $page.Params.tags }}
+                <span class="bg-muted/50 border-muted/30 text-xs flex items-center gap-1 rounded-md border px-2 py-1">
+                  <span class="font-medium">#{{ . }}</span>
+                </span>
+              {{ end }}
+              {{ if gt (len $page.Params.tags) 3 }}
+                <span class="text-xs text-muted-foreground">+{{ sub (len $page.Params.tags) 3 }}</span>
+              {{ end }}
+            </div>
+          {{ end }}
+        </div>
+      </div>
+    </div>
+    {{- end -}}
+  </a>
+</article>

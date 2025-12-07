@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>NestJS on Sandyマンのブログ</title>
+    <link>http://localhost:1313/tags/nestjs/</link>
+    <description>Recent content in NestJS on Sandyマンのブログ</description>
+    <generator>Hugo</generator>
+    <language>ja-jp</language>
+    <lastBuildDate>Fri, 05 May 2023 00:00:00 +0000</lastBuildDate>
+    <atom:link href="http://localhost:1313/tags/nestjs/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Docker×Next.js×NestJS×PostgreSQLの環境構築をしてみる</title>
+      <link>http://localhost:1313/posts/dockernext.jsnestjspostgresql%E3%81%AE%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89%E3%82%92%E3%81%97%E3%81%A6%E3%81%BF%E3%82%8B/</link>
+      <pubDate>Fri, 05 May 2023 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/dockernext.jsnestjspostgresql%E3%81%AE%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89%E3%82%92%E3%81%97%E3%81%A6%E3%81%BF%E3%82%8B/</guid>
+      <description>&lt;p&gt;皆さんこんにちは。Sandyマンです。今回は、「Docker×Next.js×NestJS×PostgreSQL」の環境構築をしていきます！ それではやっていきましょう！&#xA;（Docker未経験なので間違ってるかもです&amp;hellip;。）&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

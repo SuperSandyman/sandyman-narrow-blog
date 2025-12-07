@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>パソコン on Sandyマンのブログ</title>
+    <link>http://localhost:1313/tags/%E3%83%91%E3%82%BD%E3%82%B3%E3%83%B3/</link>
+    <description>Recent content in パソコン on Sandyマンのブログ</description>
+    <generator>Hugo</generator>
+    <language>ja-jp</language>
+    <lastBuildDate>Tue, 02 Dec 2025 00:00:00 +0000</lastBuildDate>
+    <atom:link href="http://localhost:1313/tags/%E3%83%91%E3%82%BD%E3%82%B3%E3%83%B3/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>ThinkPad T14 Gen6 ILLの雑レビュー</title>
+      <link>http://localhost:1313/posts/thinkpad-t14-gen6-ill%E3%81%AE%E9%9B%91%E3%83%AC%E3%83%93%E3%83%A5%E3%83%BC/</link>
+      <pubDate>Tue, 02 Dec 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/thinkpad-t14-gen6-ill%E3%81%AE%E9%9B%91%E3%83%AC%E3%83%93%E3%83%A5%E3%83%BC/</guid>
+      <description>&lt;p&gt;前回&lt;a href=&#34;https://www.sandyman.dev/posts/buy-thinkpad-t14g6/&#34;target=&#34;_blank&#34;&#xA;  class=&#34;inline-flex items-center gap-1&#34;&#xA;&gt;こんな記事&#xA;  &lt;svg id=&#34;external-link&#34; class=&#34;h-3 w-3 flex-shrink-0&#34;&#xA;    fill=&#34;none&#34;&#xA;    stroke=&#34;currentColor&#34;&#xA;    viewBox=&#34;0 0 24 24&#34;&gt;&lt;path fill=&#34;none&#34; stroke=&#34;currentColor&#34; stroke-linecap=&#34;round&#34; stroke-linejoin=&#34;round&#34; stroke-width=&#34;2&#34; d=&#34;M15 3h6v6m-11 5L21 3m-3 10v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6&#34;/&gt;&lt;/svg&gt;&#xA;&lt;/a&gt;を書いたわけですが、その後1週間くらいで本体が到着し、今日までそれなりに使ってきたので、軽くレビューっぽいことをしていきます。内容は前まで使っていたThinkPad X1 Carbon Gen10との比較が多めになっています。&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>ThinkPad T14 Gen6 ILLを買ってしまった</title>
+      <link>http://localhost:1313/posts/buy-thinkpad-t14g6/</link>
+      <pubDate>Thu, 09 Oct 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/buy-thinkpad-t14g6/</guid>
+      <description>&lt;p&gt;約3年前にゲットして愛用してきたThinkPad X1 Carbon Gen10が突然起動しなくなったので、新しいのを注文したよというお話です。&lt;/p&gt;&#xA;&lt;h2 id=&#34;突然の突然死&#34;&gt;突然の突然死&lt;/h2&gt;&#xA;&lt;p&gt;頭痛が痛くなるような見出しですね。なんか知らんけどThinkPadが起動しないという状況に陥りました。バッテリーの取り外し、CMOSクリア、リセットホールの押下など、できることは一通り試しましたが起動できず。電源ボタンの白3回点滅、充電ランプの橙色点灯からの消灯はするものの、とにかく起動が不可能。もうどうしようもないので、購入からまだ3年しか経っていませんが新しいマシンの購入を決めました。&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>
