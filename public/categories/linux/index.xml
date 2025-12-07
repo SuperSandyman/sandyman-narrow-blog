@@ -4,37 +4,53 @@
     <title>Linux on Sandyマンのブログ</title>
     <link>http://localhost:1313/categories/linux/</link>
     <description>Recent content in Linux on Sandyマンのブログ</description>
+    <image>
+      <title>Sandyマンのブログ</title>
+      <url>http://localhost:1313/images/opengraph-image.png</url>
+      <link>http://localhost:1313/images/opengraph-image.png</link>
+    </image>
     <generator>Hugo</generator>
-    <language>ja-jp</language>
-    <lastBuildDate>Tue, 05 Nov 2024 00:00:00 +0000</lastBuildDate>
-    <atom:link href="http://localhost:1313/categories/linux/index.xml" rel="self" type="application/rss+xml" />
+    <language>ja-JP</language>
+    <managingEditor>Sandyマンのブログ</managingEditor>
+    <webMaster>Sandyマンのブログ</webMaster>
+    <lastBuildDate>Tue, 05 Nov 2024 00:00:00 +0000</lastBuildDate><atom:link href="http://localhost:1313/categories/linux/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>外付けSSDにUbuntuをインストールして開発環境を作ろう</title>
-      <link>http://localhost:1313/posts/%E5%A4%96%E4%BB%98%E3%81%91ssd%E3%81%ABubuntu%E3%82%92%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E3%81%97%E3%81%A6%E9%96%8B%E7%99%BA%E7%92%B0%E5%A2%83%E3%82%92%E4%BD%9C%E3%82%8D%E3%81%86/</link>
+      <link>http://localhost:1313/posts/portable-ssd-ubuntu/</link>
       <pubDate>Tue, 05 Nov 2024 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/posts/%E5%A4%96%E4%BB%98%E3%81%91ssd%E3%81%ABubuntu%E3%82%92%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E3%81%97%E3%81%A6%E9%96%8B%E7%99%BA%E7%92%B0%E5%A2%83%E3%82%92%E4%BD%9C%E3%82%8D%E3%81%86/</guid>
-      <description>&lt;p&gt;実機でUbuntuを使いたいけど、デュアルブートは怖いしWindowsを消したくはない&amp;hellip;。と思って調べていると、こんな記事を発見。&lt;/p&gt;</description>
+      <author>Sandyマンのブログ</author>
+      <guid>http://localhost:1313/posts/portable-ssd-ubuntu/</guid>
+      <description>実機でUbuntuを使いたいけど、デュアルブートは怖いしWindowsを消したくはない…。と思って調べていると、こんな記事を発見。
+</description>
     </item>
+    
     <item>
       <title>【備忘録】UbuntuでLinuxカーネルをビルドしてみたときの手順</title>
-      <link>http://localhost:1313/posts/%E5%82%99%E5%BF%98%E9%8C%B2ubuntu%E3%81%A7linux%E3%82%AB%E3%83%BC%E3%83%8D%E3%83%AB%E3%82%92%E3%83%93%E3%83%AB%E3%83%89%E3%81%97%E3%81%A6%E3%81%BF%E3%81%9F%E3%81%A8%E3%81%8D%E3%81%AE%E6%89%8B%E9%A0%86/</link>
+      <link>http://localhost:1313/posts/linux-kernel-build/</link>
       <pubDate>Tue, 28 Mar 2023 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/posts/%E5%82%99%E5%BF%98%E9%8C%B2ubuntu%E3%81%A7linux%E3%82%AB%E3%83%BC%E3%83%8D%E3%83%AB%E3%82%92%E3%83%93%E3%83%AB%E3%83%89%E3%81%97%E3%81%A6%E3%81%BF%E3%81%9F%E3%81%A8%E3%81%8D%E3%81%AE%E6%89%8B%E9%A0%86/</guid>
-      <description>&lt;h2 id=&#34;はじめに&#34;&gt;はじめに&lt;/h2&gt;&#xA;&lt;p&gt;自分でLinuxカーネルをビルドしてみたときの手順などをまとめてみました。結構苦戦したので残しておきます。&lt;/p&gt;&#xA;&lt;h2 id=&#34;実行環境&#34;&gt;実行環境&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Ubuntu 22.04.1 LTS (Linux.5.15)&lt;/li&gt;&#xA;&lt;li&gt;ThinkPad X1Carbon Gen10&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;手順&#34;&gt;手順&lt;/h2&gt;&#xA;&lt;p&gt;sources.list内のdeb-srcをコメントアウトする。（#を外す）&lt;/p&gt;</description>
+      <author>Sandyマンのブログ</author>
+      <guid>http://localhost:1313/posts/linux-kernel-build/</guid>
+      <description>Ubuntu系でLinuxカーネルをビルドしてみたときの手順等をまとめた記事です。カーネルのソースコードからビルドしました。</description>
     </item>
+    
     <item>
       <title>Flatpakを使ってUbuntuにChromeをインストールする</title>
-      <link>http://localhost:1313/posts/flatpak%E3%82%92%E4%BD%BF%E3%81%A3%E3%81%A6ubuntu%E3%81%ABchrome%E3%82%92%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E3%81%99%E3%82%8B/</link>
+      <link>http://localhost:1313/posts/flatpak-chrome-install/</link>
       <pubDate>Thu, 15 Dec 2022 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/posts/flatpak%E3%82%92%E4%BD%BF%E3%81%A3%E3%81%A6ubuntu%E3%81%ABchrome%E3%82%92%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E3%81%99%E3%82%8B/</guid>
-      <description>&lt;h2 id=&#34;はじめに&#34;&gt;はじめに&lt;/h2&gt;&#xA;&lt;p&gt;私が普段使っているブラウザはFirefoxなのですが、グリーンチャンネルWebで香港国際競走を見ようとしたらなんとFirefoxに対応してませんでした！！これは大変だ！ということで、急遽レース開始の7分前くらいにChromeをインストールすることになったのですが、結構戸惑ったのでメモを残しておきます。&lt;/p&gt;</description>
+      <author>Sandyマンのブログ</author>
+      <guid>http://localhost:1313/posts/flatpak-chrome-install/</guid>
+      <description>はじめに 私が普段使っているブラウザはFirefoxなのですが、グリーンチャンネルWebで香港国際競走を見ようとしたらなんとFirefoxに対応してませんでした！！これは大変だ！ということで、急遽レース開始の7分前くらいにChromeをインストールすることになったのですが、結構戸惑ったのでメモを残しておきます。
+</description>
     </item>
+    
     <item>
       <title>暇つぶしになる面白いLinuxのコマンド5選！友達に自慢できるかも！？</title>
-      <link>http://localhost:1313/posts/%E6%9A%87%E3%81%A4%E3%81%B6%E3%81%97%E3%81%AB%E3%81%AA%E3%82%8B%E9%9D%A2%E7%99%BD%E3%81%84linux%E3%81%AE%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%895%E9%81%B8%E5%8F%8B%E9%81%94%E3%81%AB%E8%87%AA%E6%85%A2%E3%81%A7%E3%81%8D%E3%82%8B%E3%81%8B%E3%82%82/</link>
+      <link>http://localhost:1313/posts/linux-funny-command/</link>
       <pubDate>Wed, 14 Sep 2022 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/posts/%E6%9A%87%E3%81%A4%E3%81%B6%E3%81%97%E3%81%AB%E3%81%AA%E3%82%8B%E9%9D%A2%E7%99%BD%E3%81%84linux%E3%81%AE%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%895%E9%81%B8%E5%8F%8B%E9%81%94%E3%81%AB%E8%87%AA%E6%85%A2%E3%81%A7%E3%81%8D%E3%82%8B%E3%81%8B%E3%82%82/</guid>
+      <author>Sandyマンのブログ</author>
+      <guid>http://localhost:1313/posts/linux-funny-command/</guid>
       <description>皆さんこんにちは！Sandyマンです！いきなりですが、今暇ですか？私は暇です（？？？）そん</description>
     </item>
+    
   </channel>
 </rss>

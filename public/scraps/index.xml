@@ -4,30 +4,49 @@
     <title>Scraps on Sandyマンのブログ</title>
     <link>http://localhost:1313/scraps/</link>
     <description>Recent content in Scraps on Sandyマンのブログ</description>
+    <image>
+      <title>Sandyマンのブログ</title>
+      <url>http://localhost:1313/images/opengraph-image.png</url>
+      <link>http://localhost:1313/images/opengraph-image.png</link>
+    </image>
     <generator>Hugo</generator>
-    <language>ja-jp</language>
-    <lastBuildDate>Sun, 12 May 2024 00:00:00 +0000</lastBuildDate>
-    <atom:link href="http://localhost:1313/scraps/index.xml" rel="self" type="application/rss+xml" />
+    <language>ja-JP</language>
+    <managingEditor>Sandyマンのブログ</managingEditor>
+    <webMaster>Sandyマンのブログ</webMaster>
+    <lastBuildDate>Sun, 12 May 2024 00:00:00 +0000</lastBuildDate><atom:link href="http://localhost:1313/scraps/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>RemixとWebSocketとかで何か作ってみる</title>
       <link>http://localhost:1313/scraps/kojin-kaihatsu-by-remix/</link>
       <pubDate>Sun, 12 May 2024 00:00:00 +0000</pubDate>
+      <author>Sandyマンのブログ</author>
       <guid>http://localhost:1313/scraps/kojin-kaihatsu-by-remix/</guid>
-      <description>&lt;p&gt;Remixを使ってみたいので、Remix + WebSocket + CloudFlare Workersの構成で個人開発をしてみよう！という感じです。完成できるかは知りませんが、がんばります。&lt;/p&gt;</description>
+      <description>Remixを使ってみたいので、Remix + WebSocket + CloudFlare Workersの構成で個人開発をしてみよう！という感じです。完成できるかは知りませんが、がんばります。
+</description>
     </item>
+    
     <item>
       <title>2024年天皇賞・春の本気予想</title>
       <link>http://localhost:1313/scraps/tennosho-spring-2024/</link>
       <pubDate>Sun, 28 Apr 2024 00:00:00 +0000</pubDate>
+      <author>Sandyマンのブログ</author>
       <guid>http://localhost:1313/scraps/tennosho-spring-2024/</guid>
-      <description>&lt;p&gt;◎タスティエーラ&lt;br&gt;&#xA;○サリエラ&lt;br&gt;&#xA;▲テーオーロイヤル&lt;/p&gt;&#xA;&lt;p&gt;ドゥレッツァは戸崎さんが不安なので外してみた。というか「ドゥレッツァ」をローマ字入力するの難しすぎる&amp;hellip;。&lt;/p&gt;</description>
+      <description>◎タスティエーラ
+○サリエラ
+▲テーオーロイヤル
+ドゥレッツァは戸崎さんが不安なので外してみた。というか「ドゥレッツァ」をローマ字入力するの難しすぎる…。
+</description>
     </item>
+    
     <item>
       <title>大阪杯</title>
       <link>http://localhost:1313/scraps/osakahai-2023/</link>
       <pubDate>Sun, 02 Apr 2023 00:00:00 +0000</pubDate>
+      <author>Sandyマンのブログ</author>
       <guid>http://localhost:1313/scraps/osakahai-2023/</guid>
-      <description>&lt;p&gt;大阪杯結局負けました。普通にジャックドール買っておけばよかった。買ったら呪いで飛んでたかもだけど&amp;hellip;。&lt;/p&gt;&#xA;&lt;p&gt;ジェラルディーナもノースブリッジも頑張った！！次も応援したい！&lt;/p&gt;</description>
+      <description>大阪杯結局負けました。普通にジャックドール買っておけばよかった。買ったら呪いで飛んでたかもだけど…。
+ジェラルディーナもノースブリッジも頑張った！！次も応援したい！
+</description>
     </item>
+    
   </channel>
 </rss>

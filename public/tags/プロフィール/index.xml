@@ -4,16 +4,26 @@
     <title>プロフィール on Sandyマンのブログ</title>
     <link>http://localhost:1313/tags/%E3%83%97%E3%83%AD%E3%83%95%E3%82%A3%E3%83%BC%E3%83%AB/</link>
     <description>Recent content in プロフィール on Sandyマンのブログ</description>
+    <image>
+      <title>Sandyマンのブログ</title>
+      <url>http://localhost:1313/images/opengraph-image.png</url>
+      <link>http://localhost:1313/images/opengraph-image.png</link>
+    </image>
     <generator>Hugo</generator>
-    <language>ja-jp</language>
-    <lastBuildDate>Fri, 09 Sep 2022 00:00:00 +0000</lastBuildDate>
-    <atom:link href="http://localhost:1313/tags/%E3%83%97%E3%83%AD%E3%83%95%E3%82%A3%E3%83%BC%E3%83%AB/index.xml" rel="self" type="application/rss+xml" />
+    <language>ja-JP</language>
+    <managingEditor>Sandyマンのブログ</managingEditor>
+    <webMaster>Sandyマンのブログ</webMaster>
+    <lastBuildDate>Fri, 09 Sep 2022 00:00:00 +0000</lastBuildDate><atom:link href="http://localhost:1313/tags/%E3%83%97%E3%83%AD%E3%83%95%E3%82%A3%E3%83%BC%E3%83%AB/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>プロフィール</title>
-      <link>http://localhost:1313/posts/%E3%83%97%E3%83%AD%E3%83%95%E3%82%A3%E3%83%BC%E3%83%AB/</link>
+      <link>http://localhost:1313/posts/profile/</link>
       <pubDate>Fri, 09 Sep 2022 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/posts/%E3%83%97%E3%83%AD%E3%83%95%E3%82%A3%E3%83%BC%E3%83%AB/</guid>
-      <description>&lt;p&gt;Sandyマンです。完全に趣味でブログをやったりWeb開発してます。&lt;/p&gt;&#xA;&lt;h2 id=&#34;名前の由来&#34;&gt;名前の由来&lt;/h2&gt;&#xA;&lt;p&gt;アメブロでブログを始めたときに使っていたCPUが、Intelの&lt;strong&gt;Sandy Bridge&lt;/strong&gt;マイクロアーキテクチャのやつだったから。（i5 2520Mでした）&lt;/p&gt;</description>
+      <author>Sandyマンのブログ</author>
+      <guid>http://localhost:1313/posts/profile/</guid>
+      <description>Sandyマンです。完全に趣味でブログをやったりWeb開発してます。
+名前の由来 アメブロでブログを始めたときに使っていたCPUが、IntelのSandy Bridgeマイクロアーキテクチャのやつだったから。（i5 2520Mでした）
+</description>
     </item>
+    
   </channel>
 </rss>

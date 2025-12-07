@@ -1,1 +1,7 @@
 User-agent: *
+Disallow: /scraps/
+Disallow: /tags/
+Disallow: /categories/
+Allow: /
+
+Sitemap: http://localhost:1313/sitemap.xml

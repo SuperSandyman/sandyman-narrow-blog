@@ -1,8 +1,8 @@
 <!doctype html>
 <html
-  lang="ja-jp"
+  lang="ja-JP"
   data-theme="default">
-  <head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=34987&amp;path=livereload" data-no-instant defer></script>
+  <head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
     <meta charset="utf-8" />
 <meta
   name="viewport"
@@ -13,25 +13,24 @@
 
 <meta name="description" content="Pythonを使ったスクレイピングの手法について、実際の例なども交えながらわかりやすく解説。BeautifulSoupを使って初心者でも簡単にできる方法を紹介。" />
 <meta name="keywords" content="Python, BeautifulSoup, スクレイピング, おすすめ" />
-<meta name="author" content="" />
-<meta name="language" content="ja-jp" />
+<meta name="author" content="Sandyマン" />
+<meta name="language" content="ja-JP" />
 
 <meta name="robots" content="index, follow" />
-<link rel="canonical" href="http://localhost:34987/posts/beautifulsoup-python/" />
+<link rel="canonical" href="http://localhost:1313/posts/beautifulsoup-python/" />
 
 
 
-
-  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="icon" type="image/svg+xml" href="/images/favicon.png" />
 
 
 
 <link rel="manifest" href="/site.webmanifest" />
-<meta property="og:url" content="http://localhost:34987/posts/beautifulsoup-python/">
+<meta property="og:url" content="http://localhost:1313/posts/beautifulsoup-python/">
   <meta property="og:site_name" content="Sandyマンのブログ">
   <meta property="og:title" content="【Python】BeautifulSoupで誰でもらくらくスクレイピング">
   <meta property="og:description" content="Pythonを使ったスクレイピングの手法について、実際の例なども交えながらわかりやすく解説。BeautifulSoupを使って初心者でも簡単にできる方法を紹介。">
-  <meta property="og:locale" content="ja_jp">
+  <meta property="og:locale" content="ja_JP">
   <meta property="og:type" content="article">
     <meta property="article:section" content="posts">
     <meta property="article:published_time" content="2023-01-21T00:00:00+00:00">
@@ -40,9 +39,11 @@
     <meta property="article:tag" content="BeautifulSoup">
     <meta property="article:tag" content="スクレイピング">
     <meta property="article:tag" content="おすすめ">
+    <meta property="og:image" content="http://localhost:1313/images/opengraph-image.png">
 
 
-  <meta name="twitter:card" content="summary">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="http://localhost:1313/images/opengraph-image.png">
   <meta name="twitter:title" content="【Python】BeautifulSoupで誰でもらくらくスクレイピング">
   <meta name="twitter:description" content="Pythonを使ったスクレイピングの手法について、実際の例なども交えながらわかりやすく解説。BeautifulSoupを使って初心者でも簡単にできる方法を紹介。">
 
@@ -51,7 +52,8 @@
   <meta itemprop="description" content="Pythonを使ったスクレイピングの手法について、実際の例なども交えながらわかりやすく解説。BeautifulSoupを使って初心者でも簡単にできる方法を紹介。">
   <meta itemprop="datePublished" content="2023-01-21T00:00:00+00:00">
   <meta itemprop="dateModified" content="2023-01-21T00:00:00+00:00">
-  <meta itemprop="wordCount" content="122">
+  <meta itemprop="wordCount" content="1576">
+  <meta itemprop="image" content="http://localhost:1313/images/opengraph-image.png">
   <meta itemprop="keywords" content="Python,BeautifulSoup,スクレイピング,おすすめ">
 
 
@@ -88,8 +90,76 @@
 
 
 
+  
+    
+  
+
+  
+
+  
+    
+  
+
+  
+    
+  
+
+  
+    
+  
+
+  
+    
+  
+
+  
+    
+  
+
+  
+    
+  
+
+  
+    
+  
 
 
+
+
+  
+    
+  
+
+  
+    
+  
+
+  
+
+  
+    
+  
+
+  
+    
+  
+
+  
+    
+  
+
+  
+    
+  
+
+  
+    
+  
+
+  
+    
+  
 
 
 
@@ -104,8 +174,8 @@
   window.HUGO_GALLERY_CONFIG = {
     justified_gallery:  false ,
     lightbox:  false ,
-    justified: "{}",
-    lightbox_options: "{}"
+    justified: "{\"calculateitemsheight\":false,\"gutter\":30,\"lastrow\":\"center\",\"maxrowscount\":999999,\"resizedebounce\":100,\"rowheight\":300,\"rowheighttolerance\":0.25,\"transitionduration\":\"0.3s\"}",
+    lightbox_options: "{\"descposition\":\"bottom\",\"draggable\":true,\"height\":\"80vh\",\"loop\":true,\"preload\":true,\"touchnavigation\":true,\"width\":\"80vw\",\"zoomable\":true}"
   };
 </script>
 
@@ -178,12 +248,31 @@
 
 
 
+  
+
+  <script src="https://www.googletagmanager.com/gtag/js?id=G-8S0XGNJ553"></script>
+<script data-pjax>
+  window.dataLayer = window.dataLayer || [];
+
+  function gtag() {
+    dataLayer.push(arguments);
+  }
+
+  gtag('js', new Date());
+
+  gtag('config', 'G-8S0XGNJ553');
+</script>
+
+
+  
+
+
 
     <script>
       
       (function() {
         const theme = localStorage.getItem('theme') || 'system';
-        const colorScheme = localStorage.getItem('colorScheme') || 'shadcn';
+        const colorScheme = localStorage.getItem('colorScheme') || 'default';
 
         
         document.documentElement.setAttribute('data-theme', colorScheme);
@@ -317,7 +406,7 @@
     })();
   </script>
 
-    <header class=" mx-auto max-w-4xl px-4 py-6">
+    <header class="sticky top-0 z-50 mx-auto max-w-4xl px-4 py-6">
   <div
     class="border-border bg-card/80 flex items-center rounded-xl border px-6 py-4 shadow-sm backdrop-blur-sm">
     
@@ -327,43 +416,154 @@
         
           <a
             href="/"
-            class="flex h-10 w-10 items-center justify-center overflow-hidden rounded-full transition-transform duration-200 hover:scale-105"
+            class="flex h-8 w-auto max-w-[12rem] items-center justify-start overflow-visible rounded-md transition-transform duration-200 hover:scale-105"
             aria-label="Sandyマンのブログ">
             <img
-              src=""
+              src="/images/logomark.png"
               alt="Sandyマンのブログ"
-              class="h-full w-full object-cover" />
+              class="max-h-8 w-auto object-contain" />
           </a>
         
       </div>
 
       
-      <nav class="mx-8 flex flex-1 items-center justify-center">
-        <div class="flex items-center space-x-1">
+      <div class="flex flex-1 items-center justify-end gap-6">
+        
+        <nav class="flex items-center">
+          <div class="flex items-center space-x-1">
+            
+            
+              
+              
+              
+                
+                  
+                
+              
+              
+              <a
+                href="/posts/"
+                class="nav-link 
+                  text-muted-foreground hover:text-primary hover:bg-primary/10
+                 focus:ring-primary/20 relative flex items-center gap-2 rounded-lg px-4 py-2 text-sm font-medium transition-all duration-300 ease-out hover:-translate-y-0.5 hover:scale-105 focus:ring-2 focus:outline-none">
+                
+                  
+  <svg class="h-5 w-5"
+    fill="none"
+    stroke="currentColor"
+    viewBox="0 0 24 24" aria-label="Posts">
+  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 20H5a2 2 0 01-2-2V6a2 2 0 012-2h10a2 2 0 012 2v1m2 13a2 2 0 01-2-2V7m2 13a2 2 0 002-2V9a2 2 0 00-2-2h-2m-4-3H9M7 16h6M7 8h6v4H7V8z" />
+
+</svg>
+                
+                <span>
+                    Posts
+                  </span>
+              </a>
+            
+              
+              
+              
+                
+                  
+                
+              
+              
+              <a
+                href="/categories/"
+                class="nav-link 
+                  text-muted-foreground hover:text-primary hover:bg-primary/10
+                 focus:ring-primary/20 relative flex items-center gap-2 rounded-lg px-4 py-2 text-sm font-medium transition-all duration-300 ease-out hover:-translate-y-0.5 hover:scale-105 focus:ring-2 focus:outline-none">
+                
+                  
+  <svg class="h-5 w-5"
+    fill="none"
+    stroke="currentColor"
+    viewBox="0 0 24 24" aria-label="Categories">
+  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10" />
+
+</svg>
+                
+                <span>
+                    Categories
+                  </span>
+              </a>
+            
+              
+              
+              
+                
+                  
+                
+              
+              
+              <a
+                href="/tags/"
+                class="nav-link 
+                  text-muted-foreground hover:text-primary hover:bg-primary/10
+                 focus:ring-primary/20 relative flex items-center gap-2 rounded-lg px-4 py-2 text-sm font-medium transition-all duration-300 ease-out hover:-translate-y-0.5 hover:scale-105 focus:ring-2 focus:outline-none">
+                
+                  
+  <svg class="h-5 w-5"
+    fill="none"
+    stroke="currentColor"
+    viewBox="0 0 24 24" aria-label="Tags">
+  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 7h.01M7 3h5c.512 0 1.024.195 1.414.586l7 7a2 2 0 010 2.828l-7 7a2 2 0 01-2.828 0l-7-7A1.994 1.994 0 013 12V7a4 4 0 014-4z" />
+
+</svg>
+                
+                <span>
+                    Tags
+                  </span>
+              </a>
+            
+              
+              
+              
+                
+                  
+                
+              
+              
+              <a
+                href="/scraps/"
+                class="nav-link 
+                  text-muted-foreground hover:text-primary hover:bg-primary/10
+                 focus:ring-primary/20 relative flex items-center gap-2 rounded-lg px-4 py-2 text-sm font-medium transition-all duration-300 ease-out hover:-translate-y-0.5 hover:scale-105 focus:ring-2 focus:outline-none">
+                
+                  
+  <svg class="h-5 w-5"
+    fill="none"
+    stroke="currentColor"
+    viewBox="0 0 24 24" aria-label="Scraps">
+  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 20H5a2 2 0 01-2-2V6a2 2 0 012-2h10a2 2 0 012 2v1m2 13a2 2 0 01-2-2V7m2 13a2 2 0 002-2V9a2 2 0 00-2-2h-2m-4-3H9M7 16h6M7 8h6v4H7V8z" />
+
+</svg>
+                
+                <span>
+                    Scraps
+                  </span>
+              </a>
+            
+          </div>
+        </nav>
+
+        
+        <div class="flex items-center space-x-2">
           
           
-        </div>
-      </nav>
-
-      
-      <div class="flex items-center space-x-2">
-        
-        
-
-        
-        
 <div class="relative">
   <button id="color-scheme-toggle"
     class="dropdown-toggle border-border bg-background text-muted-foreground hover:text-primary hover:bg-primary/10 focus:ring-primary/20 flex h-10 w-10 items-center justify-center rounded-lg border transition-all duration-300 ease-out hover:scale-105 focus:ring-2 focus:outline-none active:scale-95"
     data-dropdown-type="color-scheme"
-    aria-label="Toggle theme"
+    aria-label="テーマを切り替え"
     aria-expanded="false"
     aria-haspopup="true">
       
   <svg class="h-5 w-5 relative z-10"
     fill="none"
     stroke="currentColor"
-    viewBox="0 0 24 24" aria-label="Toggle theme">
+    viewBox="0 0 24 24" aria-label="テーマを切り替え">
   <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 21a4 4 0 01-4-4V5a2 2 0 012-2h4a2 2 0 012 2v12a4 4 0 01-4 4zM21 5a2 2 0 00-2-2h-4a2 2 0 00-2 2v6a2 2 0 002 2h4a2 2 0 002-2V5z" />
 
 </svg></button>
@@ -371,16 +571,16 @@
   
   <div id="color-scheme-dropdown"
     class="dropdown-menu border-border bg-popover/95 absolute top-12 right-0 z-[60] hidden w-44 rounded-lg border p-1 shadow-lg backdrop-blur-sm transition-all duration-200 ease-out"
-    data-dropdown-type="color-scheme"></div>
+    data-dropdown-type="color-scheme"><button data-color-scheme="default" class="text-accent-foreground hover:bg-accent hover:text-accent-foreground focus:bg-accent focus:text-accent-foreground flex w-full items-center rounded-md px-4 py-2 text-sm transition-all duration-200 ease-out focus:outline-none"><span>Default</span></button><button data-color-scheme="nord" class="text-accent-foreground hover:bg-accent hover:text-accent-foreground focus:bg-accent focus:text-accent-foreground flex w-full items-center rounded-md px-4 py-2 text-sm transition-all duration-200 ease-out focus:outline-none"><span>Nord</span></button></div>
 </div>
 
-        
-        
+          
+          
 <div class="relative">
   <button id="theme-toggle"
     class="dropdown-toggle border-border bg-background text-muted-foreground hover:text-primary hover:bg-primary/10 focus:ring-primary/20 flex h-10 w-10 items-center justify-center rounded-lg border transition-all duration-300 ease-out hover:scale-105 focus:ring-2 focus:outline-none active:scale-95"
     data-dropdown-type="theme"
-    aria-label="Toggle theme"
+    aria-label="テーマを切り替え"
     aria-expanded="false"
     aria-haspopup="true">
       
@@ -388,7 +588,7 @@
   <svg class="h-5 w-5 sun-icon hidden relative z-10"
     fill="none"
     stroke="currentColor"
-    viewBox="0 0 24 24" aria-label="Light">
+    viewBox="0 0 24 24" aria-label="ライト">
   <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" />
 
 </svg>
@@ -397,7 +597,7 @@
   <svg class="h-5 w-5 moon-icon hidden relative z-10"
     fill="none"
     stroke="currentColor"
-    viewBox="0 0 24 24" aria-label="Dark">
+    viewBox="0 0 24 24" aria-label="ダーク">
   <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" />
 
 </svg>
@@ -406,7 +606,7 @@
   <svg class="h-5 w-5 system-icon hidden relative z-10"
     fill="none"
     stroke="currentColor"
-    viewBox="0 0 24 24" aria-label="System">
+    viewBox="0 0 24 24" aria-label="システム">
   <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
 
 </svg></button>
@@ -418,25 +618,26 @@
   <svg class="h-5 w-5 mr-3 h-4 w-4"
     fill="none"
     stroke="currentColor"
-    viewBox="0 0 24 24" aria-label="Light">
+    viewBox="0 0 24 24" aria-label="ライト">
   <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" />
 
-</svg><span>Light</span></button><button data-theme="dark" class="text-accent-foreground hover:bg-accent hover:text-accent-foreground focus:bg-accent focus:text-accent-foreground flex w-full items-center rounded-md px-4 py-2 text-sm transition-all duration-200 ease-out focus:outline-none">
+</svg><span>ライト</span></button><button data-theme="dark" class="text-accent-foreground hover:bg-accent hover:text-accent-foreground focus:bg-accent focus:text-accent-foreground flex w-full items-center rounded-md px-4 py-2 text-sm transition-all duration-200 ease-out focus:outline-none">
   <svg class="h-5 w-5 mr-3 h-4 w-4"
     fill="none"
     stroke="currentColor"
-    viewBox="0 0 24 24" aria-label="Dark">
+    viewBox="0 0 24 24" aria-label="ダーク">
   <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" />
 
-</svg><span>Dark</span></button><button data-theme="system" class="text-accent-foreground hover:bg-accent hover:text-accent-foreground focus:bg-accent focus:text-accent-foreground flex w-full items-center rounded-md px-4 py-2 text-sm transition-all duration-200 ease-out focus:outline-none">
+</svg><span>ダーク</span></button><button data-theme="system" class="text-accent-foreground hover:bg-accent hover:text-accent-foreground focus:bg-accent focus:text-accent-foreground flex w-full items-center rounded-md px-4 py-2 text-sm transition-all duration-200 ease-out focus:outline-none">
   <svg class="h-5 w-5 mr-3 h-4 w-4"
     fill="none"
     stroke="currentColor"
-    viewBox="0 0 24 24" aria-label="System">
+    viewBox="0 0 24 24" aria-label="システム">
   <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
 
-</svg><span>System</span></button></div>
+</svg><span>システム</span></button></div>
 </div>
+        </div>
       </div>
     </div>
 
@@ -449,14 +650,14 @@
     id="mobile-menu-toggle"
     class="dropdown-toggle border-border bg-background text-muted-foreground hover:bg-accent hover:text-foreground flex h-10 w-10 items-center justify-center rounded-lg border transition-colors duration-200"
     data-dropdown-type="mobile-menu"
-    aria-label="Menu"
+    aria-label="メニュー"
     aria-expanded="false"
     aria-haspopup="true">
     
   <svg class="h-5 w-5"
     fill="none"
     stroke="currentColor"
-    viewBox="0 0 24 24" aria-label="Menu">
+    viewBox="0 0 24 24" aria-label="メニュー">
   <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
 
 </svg>
@@ -472,30 +673,170 @@
     <nav class="flex flex-col">
       
       
+        
+        
+        
+          
+            
+          
+        
+        
+        <a
+          href="/posts/"
+          class="nav-link 
+            text-muted-foreground hover:text-primary hover:bg-primary/10
+           focus:ring-primary/20 relative flex items-center gap-3 rounded-md px-4 py-3 text-sm font-medium transition-all duration-200 ease-out hover:translate-x-1 focus:ring-2 focus:outline-none"
+          role="menuitem"
+          >
+          
+            
+  <svg class="h-5 w-5"
+    fill="none"
+    stroke="currentColor"
+    viewBox="0 0 24 24" aria-label="Posts">
+  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 20H5a2 2 0 01-2-2V6a2 2 0 012-2h10a2 2 0 012 2v1m2 13a2 2 0 01-2-2V7m2 13a2 2 0 002-2V9a2 2 0 00-2-2h-2m-4-3H9M7 16h6M7 8h6v4H7V8z" />
+
+</svg>
+          
+          <span
+            >
+              Posts
+            </span
+          >
+        </a>
+      
+        
+        
+        
+          
+            
+          
+        
+        
+        <a
+          href="/categories/"
+          class="nav-link 
+            text-muted-foreground hover:text-primary hover:bg-primary/10
+           focus:ring-primary/20 relative flex items-center gap-3 rounded-md px-4 py-3 text-sm font-medium transition-all duration-200 ease-out hover:translate-x-1 focus:ring-2 focus:outline-none"
+          role="menuitem"
+          >
+          
+            
+  <svg class="h-5 w-5"
+    fill="none"
+    stroke="currentColor"
+    viewBox="0 0 24 24" aria-label="Categories">
+  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10" />
+
+</svg>
+          
+          <span
+            >
+              Categories
+            </span
+          >
+        </a>
+      
+        
+        
+        
+          
+            
+          
+        
+        
+        <a
+          href="/tags/"
+          class="nav-link 
+            text-muted-foreground hover:text-primary hover:bg-primary/10
+           focus:ring-primary/20 relative flex items-center gap-3 rounded-md px-4 py-3 text-sm font-medium transition-all duration-200 ease-out hover:translate-x-1 focus:ring-2 focus:outline-none"
+          role="menuitem"
+          >
+          
+            
+  <svg class="h-5 w-5"
+    fill="none"
+    stroke="currentColor"
+    viewBox="0 0 24 24" aria-label="Tags">
+  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 7h.01M7 3h5c.512 0 1.024.195 1.414.586l7 7a2 2 0 010 2.828l-7 7a2 2 0 01-2.828 0l-7-7A1.994 1.994 0 013 12V7a4 4 0 014-4z" />
+
+</svg>
+          
+          <span
+            >
+              Tags
+            </span
+          >
+        </a>
+      
+        
+        
+        
+          
+            
+          
+        
+        
+        <a
+          href="/scraps/"
+          class="nav-link 
+            text-muted-foreground hover:text-primary hover:bg-primary/10
+           focus:ring-primary/20 relative flex items-center gap-3 rounded-md px-4 py-3 text-sm font-medium transition-all duration-200 ease-out hover:translate-x-1 focus:ring-2 focus:outline-none"
+          role="menuitem"
+          >
+          
+            
+  <svg class="h-5 w-5"
+    fill="none"
+    stroke="currentColor"
+    viewBox="0 0 24 24" aria-label="Scraps">
+  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 20H5a2 2 0 01-2-2V6a2 2 0 012-2h10a2 2 0 012 2v1m2 13a2 2 0 01-2-2V7m2 13a2 2 0 002-2V9a2 2 0 00-2-2h-2m-4-3H9M7 16h6M7 8h6v4H7V8z" />
+
+</svg>
+          
+          <span
+            >
+              Scraps
+            </span
+          >
+        </a>
+      
     </nav>
   </div>
 </div>
 
 
       
-      <div class="flex items-center space-x-2">
+      <div class="flex-1 flex items-center justify-center">
         
+          <a
+            href="/"
+            class="flex h-6 w-auto max-w-[5rem] items-center justify-center overflow-visible rounded-md transition-transform duration-200 hover:scale-105"
+            aria-label="Sandyマンのブログ">
+            <img
+              src="/images/logomark.png"
+              alt="Sandyマンのブログ"
+              class="max-h-6 w-auto object-contain" />
+          </a>
         
+      </div>
 
+      
+      <div class="flex items-center space-x-2">
         
         
 <div class="relative">
   <button id="color-scheme-toggle"
     class="dropdown-toggle border-border bg-background text-muted-foreground hover:text-primary hover:bg-primary/10 focus:ring-primary/20 flex h-10 w-10 items-center justify-center rounded-lg border transition-all duration-300 ease-out hover:scale-105 focus:ring-2 focus:outline-none active:scale-95"
     data-dropdown-type="color-scheme"
-    aria-label="Toggle theme"
+    aria-label="テーマを切り替え"
     aria-expanded="false"
     aria-haspopup="true">
       
   <svg class="h-5 w-5 relative z-10"
     fill="none"
     stroke="currentColor"
-    viewBox="0 0 24 24" aria-label="Toggle theme">
+    viewBox="0 0 24 24" aria-label="テーマを切り替え">
   <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 21a4 4 0 01-4-4V5a2 2 0 012-2h4a2 2 0 012 2v12a4 4 0 01-4 4zM21 5a2 2 0 00-2-2h-4a2 2 0 00-2 2v6a2 2 0 002 2h4a2 2 0 002-2V5z" />
 
 </svg></button>
@@ -503,7 +844,7 @@
   
   <div id="color-scheme-dropdown"
     class="dropdown-menu border-border bg-popover/95 absolute top-12 right-0 z-[60] hidden w-44 rounded-lg border p-1 shadow-lg backdrop-blur-sm transition-all duration-200 ease-out"
-    data-dropdown-type="color-scheme"></div>
+    data-dropdown-type="color-scheme"><button data-color-scheme="default" class="text-accent-foreground hover:bg-accent hover:text-accent-foreground focus:bg-accent focus:text-accent-foreground flex w-full items-center rounded-md px-4 py-2 text-sm transition-all duration-200 ease-out focus:outline-none"><span>Default</span></button><button data-color-scheme="nord" class="text-accent-foreground hover:bg-accent hover:text-accent-foreground focus:bg-accent focus:text-accent-foreground flex w-full items-center rounded-md px-4 py-2 text-sm transition-all duration-200 ease-out focus:outline-none"><span>Nord</span></button></div>
 </div>
 
         
@@ -512,7 +853,7 @@
   <button id="theme-toggle"
     class="dropdown-toggle border-border bg-background text-muted-foreground hover:text-primary hover:bg-primary/10 focus:ring-primary/20 flex h-10 w-10 items-center justify-center rounded-lg border transition-all duration-300 ease-out hover:scale-105 focus:ring-2 focus:outline-none active:scale-95"
     data-dropdown-type="theme"
-    aria-label="Toggle theme"
+    aria-label="テーマを切り替え"
     aria-expanded="false"
     aria-haspopup="true">
       
@@ -520,7 +861,7 @@
   <svg class="h-5 w-5 sun-icon hidden relative z-10"
     fill="none"
     stroke="currentColor"
-    viewBox="0 0 24 24" aria-label="Light">
+    viewBox="0 0 24 24" aria-label="ライト">
   <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" />
 
 </svg>
@@ -529,7 +870,7 @@
   <svg class="h-5 w-5 moon-icon hidden relative z-10"
     fill="none"
     stroke="currentColor"
-    viewBox="0 0 24 24" aria-label="Dark">
+    viewBox="0 0 24 24" aria-label="ダーク">
   <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" />
 
 </svg>
@@ -538,7 +879,7 @@
   <svg class="h-5 w-5 system-icon hidden relative z-10"
     fill="none"
     stroke="currentColor"
-    viewBox="0 0 24 24" aria-label="System">
+    viewBox="0 0 24 24" aria-label="システム">
   <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
 
 </svg></button>
@@ -550,24 +891,24 @@
   <svg class="h-5 w-5 mr-3 h-4 w-4"
     fill="none"
     stroke="currentColor"
-    viewBox="0 0 24 24" aria-label="Light">
+    viewBox="0 0 24 24" aria-label="ライト">
   <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" />
 
-</svg><span>Light</span></button><button data-theme="dark" class="text-accent-foreground hover:bg-accent hover:text-accent-foreground focus:bg-accent focus:text-accent-foreground flex w-full items-center rounded-md px-4 py-2 text-sm transition-all duration-200 ease-out focus:outline-none">
+</svg><span>ライト</span></button><button data-theme="dark" class="text-accent-foreground hover:bg-accent hover:text-accent-foreground focus:bg-accent focus:text-accent-foreground flex w-full items-center rounded-md px-4 py-2 text-sm transition-all duration-200 ease-out focus:outline-none">
   <svg class="h-5 w-5 mr-3 h-4 w-4"
     fill="none"
     stroke="currentColor"
-    viewBox="0 0 24 24" aria-label="Dark">
+    viewBox="0 0 24 24" aria-label="ダーク">
   <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" />
 
-</svg><span>Dark</span></button><button data-theme="system" class="text-accent-foreground hover:bg-accent hover:text-accent-foreground focus:bg-accent focus:text-accent-foreground flex w-full items-center rounded-md px-4 py-2 text-sm transition-all duration-200 ease-out focus:outline-none">
+</svg><span>ダーク</span></button><button data-theme="system" class="text-accent-foreground hover:bg-accent hover:text-accent-foreground focus:bg-accent focus:text-accent-foreground flex w-full items-center rounded-md px-4 py-2 text-sm transition-all duration-200 ease-out focus:outline-none">
   <svg class="h-5 w-5 mr-3 h-4 w-4"
     fill="none"
     stroke="currentColor"
-    viewBox="0 0 24 24" aria-label="System">
+    viewBox="0 0 24 24" aria-label="システム">
   <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
 
-</svg><span>System</span></button></div>
+</svg><span>システム</span></button></div>
 </div>
       </div>
     </div>
@@ -580,7 +921,7 @@
   
   <nav
   class="breadcrumb mb-4 md:mb-6 py-1"
-  aria-label="Breadcrumb navigation">
+  aria-label="パンくずナビゲーション">
   <ol class="text-muted-foreground flex items-center space-x-1 md:space-x-2 text-sm overflow-x-auto whitespace-nowrap scrollbar-hide py-1">
     
     <li class="flex-shrink-0">
@@ -591,11 +932,11 @@
   <svg class="h-4 w-4"
     fill="none"
     stroke="currentColor"
-    viewBox="0 0 24 24" aria-label="Home">
+    viewBox="0 0 24 24" aria-label="ホーム">
   <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m3 12 2-2m0 0 7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6" />
 
 </svg>
-        <span class="max-w-[4rem] md:max-w-none truncate">Home</span>
+        <span class="max-w-[4rem] md:max-w-none truncate">ホーム</span>
       </a>
     </li>
 
@@ -689,10 +1030,10 @@
   <svg class="h-4 w-4"
     fill="none"
     stroke="currentColor"
-    viewBox="0 0 24 24" aria-label="Published on"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+    viewBox="0 0 24 24" aria-label="公開日"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
 </svg>
         <time datetime="2023-01-21">
-          January 21, 2023
+          2023年01月21日
         </time>
       </div>
 
@@ -707,10 +1048,10 @@
   <svg class="h-4 w-4"
     fill="none"
     stroke="currentColor"
-    viewBox="0 0 24 24" aria-label="Reading time"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+    viewBox="0 0 24 24" aria-label="読了時間"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
 </svg>
           <span
-            >1 minute</span
+            >4 分</span
           >
         </div>
       
@@ -723,9 +1064,9 @@
   <svg class="h-4 w-4"
     fill="none"
     stroke="currentColor"
-    viewBox="0 0 24 24" aria-label="Word count"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h7" />
+    viewBox="0 0 24 24" aria-label="文字数"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h7" />
 </svg>
-          <span>122 words</span>
+          <span>1576 文字</span>
         </div>
       
 
@@ -904,8 +1245,8 @@
           data-auto-collapse-lines="30"
           data-auto-collapse-height="400"
           data-collapsed-height="120"
-          title="Collapse"
-          aria-label="Collapse">
+          title="折りたたむ"
+          aria-label="折りたたむ">
           <span class="collapse-icon">
             
   <svg class="h-3 w-3"
@@ -914,7 +1255,7 @@
     viewBox="0 0 24 24"><path fill="currentColor" d="M7.41 15.41L12 10.83l4.59 4.58L18 14l-6-6l-6 6z"/></svg>
           </span>
           <span class="collapse-text hidden sm:inline"
-            >Collapse</span
+            >折りたたむ</span
           >
         </button>
       <button
@@ -939,27 +1280,27 @@
 
   
   <div class="code-block-content relative" id="code-0">
-    <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-python" data-lang="python"><span style="display:flex;"><span><span style="color:#75715e"># 各種ライブラリのインポート</span>
-</span></span><span style="display:flex;"><span><span style="color:#f92672">from</span> bs4 <span style="color:#f92672">import</span> BeautifulSoup <span style="color:#66d9ef">as</span> bs
-</span></span><span style="display:flex;"><span><span style="color:#f92672">import</span> requests
-</span></span><span style="display:flex;"><span>
-</span></span><span style="display:flex;"><span><span style="color:#75715e"># URLを指定、接続する</span>
-</span></span><span style="display:flex;"><span>url <span style="color:#f92672">=</span> <span style="color:#e6db74">&#39;https://kabutan.jp/stock/?code=2674&#39;</span>
-</span></span><span style="display:flex;"><span>res <span style="color:#f92672">=</span> requests<span style="color:#f92672">.</span>get(url)
-</span></span><span style="display:flex;"><span>
-</span></span><span style="display:flex;"><span><span style="color:#75715e"># 指定したサイトからHTMLを持ってくる</span>
-</span></span><span style="display:flex;"><span>soup <span style="color:#f92672">=</span> bs(res<span style="color:#f92672">.</span>text, <span style="color:#e6db74">&#39;lxml&#39;</span>)
-</span></span><span style="display:flex;"><span><span style="color:#75715e"># kabukaのクラスがついている要素を取り出し、そこからテキストを抜き出す</span>
-</span></span><span style="display:flex;"><span>kabuka <span style="color:#f92672">=</span> soup<span style="color:#f92672">.</span>find(<span style="color:#e6db74">&#39;span&#39;</span>, class_<span style="color:#f92672">=</span><span style="color:#e6db74">&#39;kabuka&#39;</span>)<span style="color:#f92672">.</span>text
-</span></span><span style="display:flex;"><span>
-</span></span><span style="display:flex;"><span><span style="color:#75715e"># 表示する</span>
-</span></span><span style="display:flex;"><span>print(<span style="color:#e6db74">f</span><span style="color:#e6db74">&#39;今日のハードオフの株価は</span><span style="color:#e6db74">{</span>kabuka<span style="color:#e6db74">}</span><span style="color:#e6db74">です。&#39;</span>)</span></span></code></pre></div>
+    <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-python" data-lang="python"><span class="line"><span class="ln"> 1</span><span class="cl"><span class="c1"># 各種ライブラリのインポート</span>
+</span></span><span class="line"><span class="ln"> 2</span><span class="cl"><span class="kn">from</span> <span class="nn">bs4</span> <span class="kn">import</span> <span class="n">BeautifulSoup</span> <span class="k">as</span> <span class="n">bs</span>
+</span></span><span class="line"><span class="ln"> 3</span><span class="cl"><span class="kn">import</span> <span class="nn">requests</span>
+</span></span><span class="line"><span class="ln"> 4</span><span class="cl">
+</span></span><span class="line"><span class="ln"> 5</span><span class="cl"><span class="c1"># URLを指定、接続する</span>
+</span></span><span class="line"><span class="ln"> 6</span><span class="cl"><span class="n">url</span> <span class="o">=</span> <span class="s1">&#39;https://kabutan.jp/stock/?code=2674&#39;</span>
+</span></span><span class="line"><span class="ln"> 7</span><span class="cl"><span class="n">res</span> <span class="o">=</span> <span class="n">requests</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="n">url</span><span class="p">)</span>
+</span></span><span class="line"><span class="ln"> 8</span><span class="cl">
+</span></span><span class="line"><span class="ln"> 9</span><span class="cl"><span class="c1"># 指定したサイトからHTMLを持ってくる</span>
+</span></span><span class="line"><span class="ln">10</span><span class="cl"><span class="n">soup</span> <span class="o">=</span> <span class="n">bs</span><span class="p">(</span><span class="n">res</span><span class="o">.</span><span class="n">text</span><span class="p">,</span> <span class="s1">&#39;lxml&#39;</span><span class="p">)</span>
+</span></span><span class="line"><span class="ln">11</span><span class="cl"><span class="c1"># kabukaのクラスがついている要素を取り出し、そこからテキストを抜き出す</span>
+</span></span><span class="line"><span class="ln">12</span><span class="cl"><span class="n">kabuka</span> <span class="o">=</span> <span class="n">soup</span><span class="o">.</span><span class="n">find</span><span class="p">(</span><span class="s1">&#39;span&#39;</span><span class="p">,</span> <span class="n">class_</span><span class="o">=</span><span class="s1">&#39;kabuka&#39;</span><span class="p">)</span><span class="o">.</span><span class="n">text</span>
+</span></span><span class="line"><span class="ln">13</span><span class="cl">
+</span></span><span class="line"><span class="ln">14</span><span class="cl"><span class="c1"># 表示する</span>
+</span></span><span class="line"><span class="ln">15</span><span class="cl"><span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;今日のハードオフの株価は</span><span class="si">{</span><span class="n">kabuka</span><span class="si">}</span><span class="s1">です。&#39;</span><span class="p">)</span></span></span></code></pre></div>
     
     <div
       class="collapse-overlay to-card/90 pointer-events-none absolute inset-0 bg-gradient-to-b from-transparent via-transparent opacity-0 transition-opacity duration-300">
       <div
         class="text-muted-foreground bg-card/80 border-border/50 hover:bg-primary/10 hover:text-primary hover:border-primary/30 absolute bottom-4 left-1/2 -translate-x-1/2 cursor-pointer rounded-full border px-3 py-1.5 text-xs backdrop-blur-sm transition-all duration-200">
-        Click to expand and view more
+        クリックして展開し、詳細を表示
       </div>
     </div>
   </div>
@@ -1031,7 +1372,7 @@
         
         copyIcon.innerHTML = `\n  \u003csvg class=\u0022h-3 w-3\u0022\n    fill=\u0022none\u0022\n    stroke=\u0022currentColor\u0022\n    viewBox=\u00220 0 24 24\u0022\u003e\u003cpath stroke-linecap=\u0022round\u0022 stroke-linejoin=\u0022round\u0022 stroke-width=\u00222\u0022 d=\u0022M5 13l4 4L19 7\u0022 \/\u003e\n\u003c\/svg\u003e`;
         if (copyText) {
-          copyText.textContent = 'Copied';
+          copyText.textContent = 'Copied!';
         }
         copyBtn.classList.add('text-green-600');
 
@@ -1057,7 +1398,7 @@
 
         
         if (copyText) {
-          copyText.textContent = 'Selected';
+          copyText.textContent = '選択済み';
         }
 
         setTimeout(() => {
@@ -1137,9 +1478,9 @@
         
         collapseIcon.innerHTML = `\n  \u003csvg class=\u0022h-3 w-3\u0022\n    fill=\u0022none\u0022\n    stroke=\u0022currentColor\u0022\n    viewBox=\u00220 0 24 24\u0022\u003e\u003cpath stroke-linecap=\u0022round\u0022 stroke-linejoin=\u0022round\u0022 stroke-width=\u00222\u0022 d=\u0022M19 9l-7 7-7-7\u0022 \/\u003e\n\u003c\/svg\u003e`;
         if (collapseText) {
-          collapseText.textContent = 'Expand';
+          collapseText.textContent = '展開';
         }
-        collapseBtn.title = 'Expand';
+        collapseBtn.title = '展開';
 
       } else {
         
@@ -1151,9 +1492,9 @@
         
         collapseIcon.innerHTML = `\n  \u003csvg class=\u0022h-3 w-3\u0022\n    fill=\u0022none\u0022\n    stroke=\u0022currentColor\u0022\n    viewBox=\u00220 0 24 24\u0022\u003e\u003cpath fill=\u0022currentColor\u0022 d=\u0022M7.41 15.41L12 10.83l4.59 4.58L18 14l-6-6l-6 6z\u0022\/\u003e\u003c\/svg\u003e`;
         if (collapseText) {
-          collapseText.textContent = 'Collapse';
+          collapseText.textContent = '折りたたむ';
         }
-        collapseBtn.title = 'Collapse';
+        collapseBtn.title = '折りたたむ';
       }
 
       
@@ -1226,8 +1567,8 @@
           data-auto-collapse-lines="30"
           data-auto-collapse-height="400"
           data-collapsed-height="120"
-          title="Collapse"
-          aria-label="Collapse">
+          title="折りたたむ"
+          aria-label="折りたたむ">
           <span class="collapse-icon">
             
   <svg class="h-3 w-3"
@@ -1236,7 +1577,7 @@
     viewBox="0 0 24 24"><path fill="currentColor" d="M7.41 15.41L12 10.83l4.59 4.58L18 14l-6-6l-6 6z"/></svg>
           </span>
           <span class="collapse-text hidden sm:inline"
-            >Collapse</span
+            >折りたたむ</span
           >
         </button>
       <button
@@ -1261,30 +1602,30 @@
 
   
   <div class="code-block-content relative" id="code-1">
-    <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-python" data-lang="python"><span style="display:flex;"><span><span style="color:#75715e"># ライブラリを呼び出す</span>
-</span></span><span style="display:flex;"><span><span style="color:#f92672">from</span> bs4 <span style="color:#f92672">import</span> BeautifulSoup <span style="color:#66d9ef">as</span> bs
-</span></span><span style="display:flex;"><span><span style="color:#f92672">import</span> requests
-</span></span><span style="display:flex;"><span>
-</span></span><span style="display:flex;"><span><span style="color:#75715e"># 検索する単語を聞く</span>
-</span></span><span style="display:flex;"><span>words <span style="color:#f92672">=</span> str(input(<span style="color:#e6db74">&#34;検索ワード&gt;&gt;&gt;&#34;</span>))
-</span></span><span style="display:flex;"><span>
-</span></span><span style="display:flex;"><span><span style="color:#75715e"># URLを指定、アクセス</span>
-</span></span><span style="display:flex;"><span>url <span style="color:#f92672">=</span> <span style="color:#e6db74">&#39;https://www.weblio.jp/content/&#39;</span> <span style="color:#f92672">+</span> words
-</span></span><span style="display:flex;"><span>res <span style="color:#f92672">=</span> requests<span style="color:#f92672">.</span>get(url)
-</span></span><span style="display:flex;"><span>
-</span></span><span style="display:flex;"><span><span style="color:#75715e"># Beautifulsoupでいい感じに取り出す</span>
-</span></span><span style="display:flex;"><span>soup <span style="color:#f92672">=</span> bs(res<span style="color:#f92672">.</span>text, <span style="color:#e6db74">&#39;lxml&#39;</span>)
-</span></span><span style="display:flex;"><span><span style="color:#75715e"># 意味のところを取り出す</span>
-</span></span><span style="display:flex;"><span>imi <span style="color:#f92672">=</span> soup<span style="color:#f92672">.</span>find(<span style="color:#e6db74">&#34;div&#34;</span>, class_<span style="color:#f92672">=</span><span style="color:#e6db74">&#34;Sgkdj&#34;</span>)<span style="color:#f92672">.</span>text
-</span></span><span style="display:flex;"><span>
-</span></span><span style="display:flex;"><span><span style="color:#75715e"># 表示する</span>
-</span></span><span style="display:flex;"><span>print(imi)</span></span></code></pre></div>
+    <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-python" data-lang="python"><span class="line"><span class="ln"> 1</span><span class="cl"><span class="c1"># ライブラリを呼び出す</span>
+</span></span><span class="line"><span class="ln"> 2</span><span class="cl"><span class="kn">from</span> <span class="nn">bs4</span> <span class="kn">import</span> <span class="n">BeautifulSoup</span> <span class="k">as</span> <span class="n">bs</span>
+</span></span><span class="line"><span class="ln"> 3</span><span class="cl"><span class="kn">import</span> <span class="nn">requests</span>
+</span></span><span class="line"><span class="ln"> 4</span><span class="cl">
+</span></span><span class="line"><span class="ln"> 5</span><span class="cl"><span class="c1"># 検索する単語を聞く</span>
+</span></span><span class="line"><span class="ln"> 6</span><span class="cl"><span class="n">words</span> <span class="o">=</span> <span class="nb">str</span><span class="p">(</span><span class="nb">input</span><span class="p">(</span><span class="s2">&#34;検索ワード&gt;&gt;&gt;&#34;</span><span class="p">))</span>
+</span></span><span class="line"><span class="ln"> 7</span><span class="cl">
+</span></span><span class="line"><span class="ln"> 8</span><span class="cl"><span class="c1"># URLを指定、アクセス</span>
+</span></span><span class="line"><span class="ln"> 9</span><span class="cl"><span class="n">url</span> <span class="o">=</span> <span class="s1">&#39;https://www.weblio.jp/content/&#39;</span> <span class="o">+</span> <span class="n">words</span>
+</span></span><span class="line"><span class="ln">10</span><span class="cl"><span class="n">res</span> <span class="o">=</span> <span class="n">requests</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="n">url</span><span class="p">)</span>
+</span></span><span class="line"><span class="ln">11</span><span class="cl">
+</span></span><span class="line"><span class="ln">12</span><span class="cl"><span class="c1"># Beautifulsoupでいい感じに取り出す</span>
+</span></span><span class="line"><span class="ln">13</span><span class="cl"><span class="n">soup</span> <span class="o">=</span> <span class="n">bs</span><span class="p">(</span><span class="n">res</span><span class="o">.</span><span class="n">text</span><span class="p">,</span> <span class="s1">&#39;lxml&#39;</span><span class="p">)</span>
+</span></span><span class="line"><span class="ln">14</span><span class="cl"><span class="c1"># 意味のところを取り出す</span>
+</span></span><span class="line"><span class="ln">15</span><span class="cl"><span class="n">imi</span> <span class="o">=</span> <span class="n">soup</span><span class="o">.</span><span class="n">find</span><span class="p">(</span><span class="s2">&#34;div&#34;</span><span class="p">,</span> <span class="n">class_</span><span class="o">=</span><span class="s2">&#34;Sgkdj&#34;</span><span class="p">)</span><span class="o">.</span><span class="n">text</span>
+</span></span><span class="line"><span class="ln">16</span><span class="cl">
+</span></span><span class="line"><span class="ln">17</span><span class="cl"><span class="c1"># 表示する</span>
+</span></span><span class="line"><span class="ln">18</span><span class="cl"><span class="nb">print</span><span class="p">(</span><span class="n">imi</span><span class="p">)</span></span></span></code></pre></div>
     
     <div
       class="collapse-overlay to-card/90 pointer-events-none absolute inset-0 bg-gradient-to-b from-transparent via-transparent opacity-0 transition-opacity duration-300">
       <div
         class="text-muted-foreground bg-card/80 border-border/50 hover:bg-primary/10 hover:text-primary hover:border-primary/30 absolute bottom-4 left-1/2 -translate-x-1/2 cursor-pointer rounded-full border px-3 py-1.5 text-xs backdrop-blur-sm transition-all duration-200">
-        Click to expand and view more
+        クリックして展開し、詳細を表示
       </div>
     </div>
   </div>
@@ -1356,7 +1697,7 @@
         
         copyIcon.innerHTML = `\n  \u003csvg class=\u0022h-3 w-3\u0022\n    fill=\u0022none\u0022\n    stroke=\u0022currentColor\u0022\n    viewBox=\u00220 0 24 24\u0022\u003e\u003cpath stroke-linecap=\u0022round\u0022 stroke-linejoin=\u0022round\u0022 stroke-width=\u00222\u0022 d=\u0022M5 13l4 4L19 7\u0022 \/\u003e\n\u003c\/svg\u003e`;
         if (copyText) {
-          copyText.textContent = 'Copied';
+          copyText.textContent = 'Copied!';
         }
         copyBtn.classList.add('text-green-600');
 
@@ -1382,7 +1723,7 @@
 
         
         if (copyText) {
-          copyText.textContent = 'Selected';
+          copyText.textContent = '選択済み';
         }
 
         setTimeout(() => {
@@ -1462,9 +1803,9 @@
         
         collapseIcon.innerHTML = `\n  \u003csvg class=\u0022h-3 w-3\u0022\n    fill=\u0022none\u0022\n    stroke=\u0022currentColor\u0022\n    viewBox=\u00220 0 24 24\u0022\u003e\u003cpath stroke-linecap=\u0022round\u0022 stroke-linejoin=\u0022round\u0022 stroke-width=\u00222\u0022 d=\u0022M19 9l-7 7-7-7\u0022 \/\u003e\n\u003c\/svg\u003e`;
         if (collapseText) {
-          collapseText.textContent = 'Expand';
+          collapseText.textContent = '展開';
         }
-        collapseBtn.title = 'Expand';
+        collapseBtn.title = '展開';
 
       } else {
         
@@ -1476,9 +1817,9 @@
         
         collapseIcon.innerHTML = `\n  \u003csvg class=\u0022h-3 w-3\u0022\n    fill=\u0022none\u0022\n    stroke=\u0022currentColor\u0022\n    viewBox=\u00220 0 24 24\u0022\u003e\u003cpath fill=\u0022currentColor\u0022 d=\u0022M7.41 15.41L12 10.83l4.59 4.58L18 14l-6-6l-6 6z\u0022\/\u003e\u003c\/svg\u003e`;
         if (collapseText) {
-          collapseText.textContent = 'Collapse';
+          collapseText.textContent = '折りたたむ';
         }
-        collapseBtn.title = 'Collapse';
+        collapseBtn.title = '折りたたむ';
       }
 
       
@@ -1538,67 +1879,11 @@
 
 
 
+  
 
 
 
 
-  <div class="post-license bg-muted/30 border-border mb-8 rounded-xl border p-6">
-    <div class="flex items-start gap-4">
-      
-      <div
-        class="bg-primary/10 flex h-12 w-12 flex-shrink-0 items-center justify-center rounded-lg">
-        
-  <svg class="h-6 w-6"
-    fill="none"
-    stroke="currentColor"
-    viewBox="0 0 24 24" aria-label="许可证"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
-</svg>
-      </div>
-
-      
-      <div class="flex-1 min-w-0">
-        <h3 class="text-foreground mb-2 text-lg font-semibold">
-          Copyright Notice
-        </h3>
-
-        <div class="text-muted-foreground space-y-2 text-sm">
-          
-          
-
-          
-          <p>
-            <strong>Link:</strong>
-            <a
-              href="http://localhost:34987/posts/beautifulsoup-python/"
-              class="text-primary hover:text-primary/80 transition-colors break-all hyphens-auto duration-200">
-              http://localhost:34987/posts/beautifulsoup-python/
-            </a>
-          </p>
-
-          
-          <p>
-            <strong>License:</strong>
-            
-              <a
-                href="https://creativecommons.org/licenses/by-nc-sa/4.0/"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="text-primary hover:text-primary/80 transition-colors duration-200">
-                知识共享署名-非商业性使用-相同方式共享 4.0 国际许可协议
-              </a>
-            
-          </p>
-
-          
-          
-          <p class="text-xs">
-            本作品采用知识共享署名-非商业性使用-相同方式共享 4.0 国际许可协议进行许可。
-          </p>
-          
-        </div>
-      </div>
-    </div>
-  </div>
 
 
 
@@ -1611,7 +1896,7 @@
 
   <nav
     class="post-navigation mb-12"
-    aria-label="Post navigation">
+    aria-label="記事ナビゲーション">
     <div class="grid grid-cols-1 gap-4 md:grid-cols-2">
       
       <div class="nav-item">
@@ -1628,7 +1913,7 @@
     viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7" />
 </svg>
                 <span class="text-muted-foreground text-sm font-medium">
-                  Previous
+                  前の記事
                 </span>
               </div>
 
@@ -1647,7 +1932,7 @@
     viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
 </svg>
               <time datetime="2022-12-31">
-                Dec 31
+                12月31日
               </time>
             </div>
           </a>
@@ -1663,7 +1948,7 @@
             <div>
               <div class="mb-3 flex items-center justify-end gap-3">
                 <span class="text-muted-foreground text-sm font-medium">
-                  Next
+                  次の記事
                 </span>
                 
   <svg class="h-4 w-4"
@@ -1682,7 +1967,7 @@
             <div
               class="text-muted-foreground mt-auto flex items-center justify-end gap-2 text-xs">
               <time datetime="2023-02-15">
-                Feb 15
+                02月15日
               </time>
               
   <svg class="h-3 w-3"
@@ -1719,7 +2004,7 @@
     viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13.828 10.172a4 4 0 00-5.656 0l-4 4a4 4 0 105.656 5.656l1.102-1.101m-.758-4.899a4 4 0 005.656 0l4-4a4 4 0 00-5.656-5.656l-1.1 1.1" />
 </svg>
       <h2 class="text-foreground text-2xl font-bold">
-        Related Posts
+        関連記事
       </h2>
     </div>
 
@@ -1783,7 +2068,6 @@
       <div class="text-muted-foreground text-sm text-center md:text-left">
         <p class="mb-2">
           &copy; 2025 Sandyマンのブログ.
-          All rights reserved.
         </p>
         <p class="flex flex-wrap items-center justify-center gap-1 md:justify-start">
           <span>Powered by</span>
@@ -1809,10 +2093,69 @@
 
       
       
+        <div class="flex items-center gap-3">
+          
+            <a
+              href="https://github.com/SuperSandyman"
+              
+                target="_blank" rel="noopener noreferrer"
+              
+              class="text-muted-foreground hover:text-primary focus:ring-primary/20 rounded-lg p-1 transition-all duration-300 ease-out hover:scale-110 focus:ring-2 focus:outline-none"
+              title="GitHub"
+              aria-label="GitHub">
+              
+                
+  <svg class="h-6 w-6"
+    fill="none"
+    stroke="currentColor"
+    viewBox="0 0 24 24" aria-label="GitHub"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5c.08-1.25-.27-2.48-1-3.5c.28-1.15.28-2.35 0-3.5c0 0-1 0-3 1.5c-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5c-.39.49-.68 1.05-.85 1.65S8.93 17.38 9 18v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></g></svg>
+              
+            </a>
+          
+            <a
+              href="https://x.com/sandyman_linux"
+              
+                target="_blank" rel="noopener noreferrer"
+              
+              class="text-muted-foreground hover:text-primary focus:ring-primary/20 rounded-lg p-1 transition-all duration-300 ease-out hover:scale-110 focus:ring-2 focus:outline-none"
+              title="Twitter"
+              aria-label="Twitter">
+              
+                
+  <svg class="h-6 w-6"
+    fill="none"
+    stroke="currentColor"
+    viewBox="0 0 24 24" aria-label="Twitter"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6c2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4c-.9-4.2 4-6.6 7-3.8c1.1 0 3-1.2 3-1.2"/></svg>
+              
+            </a>
+          
+            <a
+              href="https://youtube.com/@sandyman_linux"
+              
+                target="_blank" rel="noopener noreferrer"
+              
+              class="text-muted-foreground hover:text-primary focus:ring-primary/20 rounded-lg p-1 transition-all duration-300 ease-out hover:scale-110 focus:ring-2 focus:outline-none"
+              title="YouTube"
+              aria-label="YouTube">
+              
+                
+  <svg class="h-6 w-6"
+    fill="none"
+    stroke="currentColor"
+    viewBox="0 0 24 24" aria-label="YouTube">
+  <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+
+</svg>
+              
+            </a>
+          
+        </div>
+      
 
     </div>
   </div>
 </footer>
+
 
     
     
@@ -1823,9 +2166,9 @@
 <div
   id="dock"
   class="pointer-events-none fixed bottom-4 left-1/2 z-[9999] w-fit -translate-x-1/2 translate-y-24 opacity-0 transition-all duration-300 ease-out sm:right-0 sm:left-0 sm:mx-auto sm:translate-x-0"
-  data-dock-mode="scroll"
+  data-dock-mode="float"
   role="toolbar"
-  aria-label="Quick action toolbar">
+  aria-label="クイックアクションツールバー">
   <nav
     class="border-border bg-card/80 scrollbar-hide xs:px-3 xs:py-2 mx-auto flex max-w-[calc(100vw-2rem)] min-w-fit items-center justify-center overflow-x-auto rounded-2xl border px-4 py-3 shadow-lg backdrop-blur-sm sm:px-4 sm:py-3">
     
@@ -1833,8 +2176,8 @@
       <button
         id="dock-back"
         class="text-muted-foreground hover:text-primary hover:bg-primary/10 focus:ring-primary/20 xs:px-2 xs:py-1.5 flex flex-shrink-0 items-center gap-2 rounded-lg px-3 py-2 text-sm font-medium transition-all duration-300 ease-out hover:-translate-y-0.5 hover:scale-105 focus:ring-2 focus:outline-none sm:px-3 sm:py-2"
-        title="Back"
-        aria-label="Back">
+        title="戻る"
+        aria-label="戻る">
         
   <svg class="h-4 w-4"
     fill="none"
@@ -1845,7 +2188,7 @@
 
 </svg>
         <span class="hidden sm:inline"
-          >Back</span
+          >戻る</span
         >
       </button>
 
@@ -1859,8 +2202,8 @@
       <button
         id="dock-toc"
         class="text-muted-foreground hover:text-primary hover:bg-primary/10 focus:ring-primary/20 xs:px-2 xs:py-1.5 flex flex-shrink-0 items-center gap-2 rounded-lg px-3 py-2 text-sm font-medium transition-all duration-300 ease-out hover:-translate-y-0.5 hover:scale-105 focus:ring-2 focus:outline-none sm:px-3 sm:py-2"
-        title="Table of Contents"
-        aria-label="Table of Contents">
+        title="目次"
+        aria-label="目次">
         
   <svg class="h-4 w-4"
     fill="none"
@@ -1875,7 +2218,7 @@
 
 </svg>
         <span class="hidden sm:inline"
-          >Table of Contents</span
+          >目次</span
         >
       </button>
 
@@ -1888,8 +2231,8 @@
     <button
       id="dock-search"
       class="text-muted-foreground hover:text-primary hover:bg-primary/10 focus:ring-primary/20 xs:px-3 xs:py-1.5 flex flex-shrink-0 items-center gap-2 rounded-lg px-4 py-2 text-sm font-medium transition-all duration-300 ease-out hover:-translate-y-0.5 hover:scale-105 focus:ring-2 focus:outline-none sm:px-4 sm:py-2"
-      title="Search"
-      aria-label="Search">
+      title="検索"
+      aria-label="検索">
       
   <svg class="h-4 w-4"
     fill="none"
@@ -1899,7 +2242,7 @@
 
 </svg>
       <span class="hidden md:inline"
-        >Search</span
+        >検索</span
       >
     </button>
 
@@ -1915,8 +2258,8 @@
     <button
       id="dock-top"
       class="text-muted-foreground hover:text-primary hover:bg-primary/10 focus:ring-primary/20 xs:px-2 xs:py-1.5 flex flex-shrink-0 items-center gap-2 rounded-lg px-3 py-2 text-sm font-medium transition-all duration-300 ease-out hover:-translate-y-0.5 hover:scale-105 focus:ring-2 focus:outline-none sm:px-3 sm:py-2"
-      title="Back to Top"
-      aria-label="Back to Top">
+      title="トップに戻る"
+      aria-label="トップに戻る">
       
   <svg class="h-4 w-4"
     fill="none"
@@ -1926,13 +2269,30 @@
 
 </svg>
       <span class="hidden sm:inline"
-        >Top</span
+        >トップ</span
       >
     </button>
   </nav>
 </div>
 
 
+
+<div
+  id="dock-float-trigger"
+  class="pointer-events-auto fixed bottom-0 left-0 right-0 z-[9998] cursor-pointer">
+  <div class="absolute inset-0 bg-gradient-to-t from-muted-foreground/20 to-transparent h-8 transition-all duration-200 ease-out"></div>
+  
+  
+  <div class="relative mx-auto flex h-8 w-12 items-center justify-center">
+    <span id="dock-float-icon">
+      
+  <svg class="h-3 w-3"
+    fill="none"
+    stroke="currentColor"
+    viewBox="0 0 24 24"><path fill="currentColor" d="M7.41 15.41L12 10.83l4.59 4.58L18 14l-6-6l-6 6z"/></svg>
+    </span>
+  </div>
+</div>
 
 
 
@@ -1975,7 +2335,7 @@
 
 </svg>
         <h2 id="toc-title" class="text-foreground text-lg font-semibold">
-          Table of Contents
+          目次
         </h2>
       </div>
 
@@ -1983,8 +2343,8 @@
       <button
         id="toc-close"
         class="text-muted-foreground hover:text-primary hover:bg-primary/10 focus:ring-primary/20 rounded-lg p-2 transition-all duration-200 ease-out hover:-translate-y-0.5 hover:scale-105 focus:ring-2 focus:outline-none"
-        title="Close"
-        aria-label="Close">
+        title="閉じる"
+        aria-label="閉じる">
         
   <svg class="h-4 w-4"
     fill="none"
@@ -2001,7 +2361,7 @@
       <nav
         id="toc-nav"
         class="toc-scrollbar"
-        aria-label="Table of Contents Navigation">
+        aria-label="目次ナビゲーション">
           
           <div id="toc-content">
             <nav id="TableOfContents">
@@ -2021,7 +2381,7 @@
     
     <div class="border-border bg-muted/20 border-t px-4 py-3">
       <div class="text-muted-foreground text-center text-xs">
-        <span>Click to jump to the section</span>
+        <span>クリックしてセクションにジャンプ</span>
       </div>
     </div>
   </div>
@@ -2030,6 +2390,49 @@
     
 
 
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.css"
+    integrity="sha384-5TcZemv2l/9On385z///+d7MSYlvIEw9FuZTIdZ14vJLqWphw7e7ZPuOiCHJcFCP"
+    crossorigin="anonymous" />
+  <script
+    defer
+    src="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.js"
+    integrity="sha384-cMkvdD8LoxVzGF/RPUKAcvmm49FQ0oxwDF3BGKtDXcEc+T1b2N+teh/OJfpU0jr6"
+    crossorigin="anonymous"></script>
+  <script
+    defer
+    src="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/contrib/auto-render.min.js"
+    integrity="sha384-hCXGrW6PitJEwbkoStFjeJxv+fSOOQKOPbJxSfM6G5sWZjAyWhXiTIIAmQqnlLlh"
+    crossorigin="anonymous"></script>
+
+<script>
+    
+    function initKaTeX() {
+        if (typeof renderMathInElement === 'undefined') {
+            setTimeout(initKaTeX, 100);
+            return;
+        }
+
+        var delimiters = [{"display":true,"left":"$$","right":"$$"},{"display":false,"left":"$","right":"$"},{"display":false,"left":"\\(","right":"\\)"},{"display":true,"left":"\\[","right":"\\]"}];
+
+        renderMathInElement(document.body, {
+            delimiters: delimiters,
+            throwOnError: false,
+            errorColor: '#cc0000',
+            fleqn: false,
+            leqno: false,
+            trust: false
+        });
+    }
+
+    
+    if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', initKaTeX);
+    } else {
+        initKaTeX();
+    }
+</script>
     
 
 
@@ -2064,8 +2467,8 @@
       <button
         id="search-clear"
         class="text-muted-foreground hover:text-foreground hover:bg-muted/50 pointer-events-none absolute top-1/2 left-0 z-10 h-5 w-5 -translate-y-1/2 rounded opacity-0 transition-all duration-200"
-        title="Clear"
-        aria-label="Clear">
+        title="クリア"
+        aria-label="クリア">
         
   <svg class="h-4 w-4"
     fill="none"
@@ -2080,7 +2483,7 @@
       <input
         id="search-input"
         type="text"
-        placeholder="Search posts..."
+        placeholder="記事を検索..."
         class="text-foreground placeholder:text-muted-foreground w-full border-none bg-transparent pl-8 text-lg outline-none"
         autocomplete="off"
         spellcheck="false" />
@@ -2090,8 +2493,8 @@
     <button
       id="search-close"
       class="text-muted-foreground hover:text-foreground hover:bg-muted/50 flex h-6 w-6 items-center justify-center rounded-md p-0.5 transition-all duration-200"
-      title="Close"
-      aria-label="Close">
+      title="閉じる"
+      aria-label="閉じる">
       
   <svg class="h-4 w-4"
     fill="none"
@@ -2121,10 +2524,10 @@
 </svg>
       </div>
       <h3 class="text-foreground mb-2 text-lg font-semibold">
-        Start searching
+        検索を開始
       </h3>
       <p class="text-muted-foreground text-sm">
-        Enter keywords to search articles
+        キーワードを入力して記事を検索
       </p>
     </div>
 
@@ -2135,7 +2538,7 @@
       <div
         class="mr-3 h-6 w-6 animate-spin rounded-full border-2 border-current border-t-transparent"></div>
       <span class="text-muted-foreground"
-        >Searching...</span
+        >検索中...</span
       >
     </div>
 
@@ -2153,10 +2556,10 @@
 </svg>
       </div>
       <h3 class="text-foreground mb-2 text-lg font-semibold">
-        No results found
+        結果が見つかりません
       </h3>
       <p class="text-muted-foreground text-sm">
-        Try using different keywords
+        別のキーワードを試してください
       </p>
     </div>
 
@@ -2166,7 +2569,7 @@
       <div
         id="search-stats"
         class="text-muted-foreground border-border border-b px-4 py-3 text-sm"
-        data-template="Found %d results">
+        data-template="%d 件の結果が見つかりました">
       </div>
 
       
@@ -2187,7 +2590,7 @@
             >↑↓</kbd
           >
           <span class="hidden sm:inline"
-            >Navigate</span
+            >ナビゲート</span
           >
         </div>
         <div class="flex items-center gap-1">
@@ -2196,7 +2599,7 @@
             >↵</kbd
           >
           <span class="hidden sm:inline"
-            >Select</span
+            >選択</span
           >
         </div>
         <div class="flex items-center gap-1">
@@ -2205,7 +2608,7 @@
             >ESC</kbd
           >
           <span class="hidden sm:inline"
-            >Close</span
+            >閉じる</span
           >
         </div>
       </div>
@@ -2213,7 +2616,7 @@
         <kbd class="bg-muted border-border rounded border px-1.5 py-0.5 text-xs"
           >⌘K</kbd
         >
-        <span>Shortcut</span>
+        <span>ショートカット</span>
       </div>
     </div>
   </div>

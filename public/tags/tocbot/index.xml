@@ -4,16 +4,25 @@
     <title>Tocbot on Sandyマンのブログ</title>
     <link>http://localhost:1313/tags/tocbot/</link>
     <description>Recent content in Tocbot on Sandyマンのブログ</description>
+    <image>
+      <title>Sandyマンのブログ</title>
+      <url>http://localhost:1313/images/opengraph-image.png</url>
+      <link>http://localhost:1313/images/opengraph-image.png</link>
+    </image>
     <generator>Hugo</generator>
-    <language>ja-jp</language>
-    <lastBuildDate>Sat, 23 Sep 2023 00:00:00 +0000</lastBuildDate>
-    <atom:link href="http://localhost:1313/tags/tocbot/index.xml" rel="self" type="application/rss+xml" />
+    <language>ja-JP</language>
+    <managingEditor>Sandyマンのブログ</managingEditor>
+    <webMaster>Sandyマンのブログ</webMaster>
+    <lastBuildDate>Sat, 23 Sep 2023 00:00:00 +0000</lastBuildDate><atom:link href="http://localhost:1313/tags/tocbot/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Tocbotを使ってマークダウンブログに目次を実装</title>
-      <link>http://localhost:1313/posts/tocbot%E3%82%92%E4%BD%BF%E3%81%A3%E3%81%A6%E3%83%9E%E3%83%BC%E3%82%AF%E3%83%80%E3%82%A6%E3%83%B3%E3%83%96%E3%83%AD%E3%82%B0%E3%81%AB%E7%9B%AE%E6%AC%A1%E3%82%92%E5%AE%9F%E8%A3%85/</link>
+      <link>http://localhost:1313/posts/tocbot-make-toc/</link>
       <pubDate>Sat, 23 Sep 2023 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/posts/tocbot%E3%82%92%E4%BD%BF%E3%81%A3%E3%81%A6%E3%83%9E%E3%83%BC%E3%82%AF%E3%83%80%E3%82%A6%E3%83%B3%E3%83%96%E3%83%AD%E3%82%B0%E3%81%AB%E7%9B%AE%E6%AC%A1%E3%82%92%E5%AE%9F%E8%A3%85/</guid>
-      <description>&lt;h2 id=&#34;概要&#34;&gt;概要&lt;/h2&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://github.com/tscanlin/tocbot&#34;target=&#34;_blank&#34;&#xA;  class=&#34;inline-flex items-center gap-1&#34;&#xA;&gt;Tocbot&#xA;  &lt;svg id=&#34;external-link&#34; class=&#34;h-3 w-3 flex-shrink-0&#34;&#xA;    fill=&#34;none&#34;&#xA;    stroke=&#34;currentColor&#34;&#xA;    viewBox=&#34;0 0 24 24&#34;&gt;&lt;path fill=&#34;none&#34; stroke=&#34;currentColor&#34; stroke-linecap=&#34;round&#34; stroke-linejoin=&#34;round&#34; stroke-width=&#34;2&#34; d=&#34;M15 3h6v6m-11 5L21 3m-3 10v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6&#34;/&gt;&lt;/svg&gt;&#xA;&lt;/a&gt;という目次を作成できるライブラリを使って、Next.js製マークダウンブログに目次機能を実装します。&lt;/p&gt;</description>
+      <author>Sandyマンのブログ</author>
+      <guid>http://localhost:1313/posts/tocbot-make-toc/</guid>
+      <description>概要 Tocbot という目次を作成できるライブラリを使って、Next.js製マークダウンブログに目次機能を実装します。
+</description>
     </item>
+    
   </channel>
 </rss>

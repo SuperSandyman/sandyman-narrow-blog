@@ -1,0 +1,7 @@
+User-agent: *
+Disallow: /scraps/
+Disallow: /tags/
+Disallow: /categories/
+Allow: /
+
+Sitemap: {{ .Site.BaseURL }}sitemap.xml

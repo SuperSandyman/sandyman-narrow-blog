@@ -4,16 +4,26 @@
     <title>Directus on Sandyマンのブログ</title>
     <link>http://localhost:1313/categories/directus/</link>
     <description>Recent content in Directus on Sandyマンのブログ</description>
+    <image>
+      <title>Sandyマンのブログ</title>
+      <url>http://localhost:1313/images/opengraph-image.png</url>
+      <link>http://localhost:1313/images/opengraph-image.png</link>
+    </image>
     <generator>Hugo</generator>
-    <language>ja-jp</language>
-    <lastBuildDate>Sat, 20 Apr 2024 00:00:00 +0000</lastBuildDate>
-    <atom:link href="http://localhost:1313/categories/directus/index.xml" rel="self" type="application/rss+xml" />
+    <language>ja-JP</language>
+    <managingEditor>Sandyマンのブログ</managingEditor>
+    <webMaster>Sandyマンのブログ</webMaster>
+    <lastBuildDate>Sat, 20 Apr 2024 00:00:00 +0000</lastBuildDate><atom:link href="http://localhost:1313/categories/directus/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>VPSのUbuntuでDirectusをホスティングしたときのメモ</title>
-      <link>http://localhost:1313/posts/vps%E3%81%AEubuntu%E3%81%A7directus%E3%82%92%E3%83%9B%E3%82%B9%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E3%81%97%E3%81%9F%E3%81%A8%E3%81%8D%E3%81%AE%E3%83%A1%E3%83%A2/</link>
+      <link>http://localhost:1313/posts/directus-install-ubuntu/</link>
       <pubDate>Sat, 20 Apr 2024 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/posts/vps%E3%81%AEubuntu%E3%81%A7directus%E3%82%92%E3%83%9B%E3%82%B9%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E3%81%97%E3%81%9F%E3%81%A8%E3%81%8D%E3%81%AE%E3%83%A1%E3%83%A2/</guid>
-      <description>&lt;p&gt;皆さんこんにちは！Sandyマンです！&lt;/p&gt;&#xA;&lt;p&gt;先日、当ブログのコンテンツ管理をマークダウン+Gitから、ヘッドレスCMSの「Directus」へ移行してみました。Ubuntuでセルフホスティングして運用しているのですが、その際に日本語の情報がほとんどなかったので、軽く記録を残しておきます&amp;hellip;。&lt;/p&gt;</description>
+      <author>Sandyマンのブログ</author>
+      <guid>http://localhost:1313/posts/directus-install-ubuntu/</guid>
+      <description>皆さんこんにちは！Sandyマンです！
+先日、当ブログのコンテンツ管理をマークダウン+Gitから、ヘッドレスCMSの「Directus」へ移行してみました。Ubuntuでセルフホスティングして運用しているのですが、その際に日本語の情報がほとんどなかったので、軽く記録を残しておきます…。
+</description>
     </item>
+    
   </channel>
 </rss>

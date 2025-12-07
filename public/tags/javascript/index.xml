@@ -4,23 +4,35 @@
     <title>JavaScript on Sandyマンのブログ</title>
     <link>http://localhost:1313/tags/javascript/</link>
     <description>Recent content in JavaScript on Sandyマンのブログ</description>
+    <image>
+      <title>Sandyマンのブログ</title>
+      <url>http://localhost:1313/images/opengraph-image.png</url>
+      <link>http://localhost:1313/images/opengraph-image.png</link>
+    </image>
     <generator>Hugo</generator>
-    <language>ja-jp</language>
-    <lastBuildDate>Sun, 07 May 2023 00:00:00 +0000</lastBuildDate>
-    <atom:link href="http://localhost:1313/tags/javascript/index.xml" rel="self" type="application/rss+xml" />
+    <language>ja-JP</language>
+    <managingEditor>Sandyマンのブログ</managingEditor>
+    <webMaster>Sandyマンのブログ</webMaster>
+    <lastBuildDate>Sun, 07 May 2023 00:00:00 +0000</lastBuildDate><atom:link href="http://localhost:1313/tags/javascript/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>React×TypeScriptの基本についてまとめる</title>
-      <link>http://localhost:1313/posts/reacttypescript%E3%81%AE%E5%9F%BA%E6%9C%AC%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E3%81%BE%E3%81%A8%E3%82%81%E3%82%8B/</link>
+      <link>http://localhost:1313/posts/react-typescript-howto/</link>
       <pubDate>Sun, 07 May 2023 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/posts/reacttypescript%E3%81%AE%E5%9F%BA%E6%9C%AC%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E3%81%BE%E3%81%A8%E3%82%81%E3%82%8B/</guid>
-      <description>&lt;p&gt;皆さんこんにちは。Sandyマンです。今回は、「React×TypeScriptの基本」ということでやっていこうと思います。それではやっていきます！&lt;/p&gt;</description>
+      <author>Sandyマンのブログ</author>
+      <guid>http://localhost:1313/posts/react-typescript-howto/</guid>
+      <description>皆さんこんにちは。Sandyマンです。今回は、「React×TypeScriptの基本」ということでやっていこうと思います。それではやっていきます！
+</description>
     </item>
+    
     <item>
       <title>VSCodeで開発するときのおすすめ拡張機能を紹介する</title>
-      <link>http://localhost:1313/posts/vscode%E3%81%A7%E9%96%8B%E7%99%BA%E3%81%99%E3%82%8B%E3%81%A8%E3%81%8D%E3%81%AE%E3%81%8A%E3%81%99%E3%81%99%E3%82%81%E6%8B%A1%E5%BC%B5%E6%A9%9F%E8%83%BD%E3%82%92%E7%B4%B9%E4%BB%8B%E3%81%99%E3%82%8B/</link>
+      <link>http://localhost:1313/posts/vscode-addon-themes/</link>
       <pubDate>Fri, 04 Nov 2022 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/posts/vscode%E3%81%A7%E9%96%8B%E7%99%BA%E3%81%99%E3%82%8B%E3%81%A8%E3%81%8D%E3%81%AE%E3%81%8A%E3%81%99%E3%81%99%E3%82%81%E6%8B%A1%E5%BC%B5%E6%A9%9F%E8%83%BD%E3%82%92%E7%B4%B9%E4%BB%8B%E3%81%99%E3%82%8B/</guid>
-      <description>&lt;p&gt;皆さんこんにちは！Sandyマンです！今回は、プログラマー御用達のエディタ「Visual Studio Code」（以下VSCode）のおすすめ拡張機能を紹介します！それではやっていきましょう！&lt;/p&gt;</description>
+      <author>Sandyマンのブログ</author>
+      <guid>http://localhost:1313/posts/vscode-addon-themes/</guid>
+      <description>皆さんこんにちは！Sandyマンです！今回は、プログラマー御用達のエディタ「Visual Studio Code」（以下VSCode）のおすすめ拡張機能を紹介します！それではやっていきましょう！
+</description>
     </item>
+    
   </channel>
 </rss>

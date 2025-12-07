@@ -5,16 +5,29 @@ defaultContentLanguageInSubdir: false
 title: "Sandyマンのブログ"
 theme: "hugo-narrow"
 
+# Disable multilingual mode (only use Japanese)
+languages:
+  ja:
+    languageCode: ja-JP
+    languageName: "日本語"
+    weight: 1
+
 hasCJKLanguage: true
 enableEmoji: true
 enableRobotsTXT: true
 enableGitInfo: true
 
-googleAnalytics: "G-8S0XGNJ553"
+# Sitemap configuration for SEO
+sitemap:
+  filename: sitemap.xml
+
+# RSS configuration
+rss:
+  limit: 20
 
 permalinks:
-  posts: /posts/:slug/
-  pages: /:slug/
+  posts: /posts/:contentbasename/
+  pages: /:contentbasename/
   
 # pagination
 pagination:
@@ -28,24 +41,26 @@ taxonomies:
 
 menus:
   main:
+    - name: Posts
+      pageRef: /posts
+      weight: 10
+      params:
+        icon: posts
     - name: Categories
       pageRef: /categories
-      weight: 10
+      weight: 20
       params:
         icon: categories
     - name: Tags
       pageRef: /tags
-      weight: 20
+      weight: 30
       params:
         icon: tags
     - name: Scraps
       pageRef: /scraps
-      weight: 30
+      weight: 40
       params:
         icon: posts
-    - name: Zenn
-      url: https://zenn.dev/sandyman
-      weight: 40
 
   # footer social link
   social:
@@ -55,7 +70,7 @@ menus:
       params:
         icon: github
     - name: Twitter
-      url: https://twitter.com/sandyman_blog
+      url: https://x.com/sandyman_linux
       weight: 20
       params:
         icon: twitter
@@ -68,13 +83,23 @@ menus:
 params:
   # Basic site info with SEO
   mainSections: ["posts"]
-  description: "プログラミングから競馬までなんでも書いてます。"
-  keywords: ["ブログ", "競馬", "プログラミング"]
+  description: "プログラミングから競馬までなんでも書いてます。PythonやJavaScript、Linux、Web開発などの技術記事と競馬予想を発信するブログです。"
+  keywords: ["ブログ", "プログラミング", "Python", "JavaScript", "競馬", "Linux", "Web開発", "技術ブログ"]
   defaultAuthor: "Sandyマン"
   language: "ja-JP"
   shortName: "Sandyマンのブログ"
   images:
-  - "/images/og-default.avif"
+  - "/images/opengraph-image.png"
+  
+  # SEO設定
+  env: "production"
+  enableImageOptimization: true
+  
+  # Twitter Card設定
+  twitter:
+    card: "summary_large_image"
+    site: "@sandyman_blog"
+    creator: "@sandyman_blog"
 
   logo:
     image: "/images/logomark.png"
@@ -83,10 +108,9 @@ params:
     svg: "/images/favicon.png"
 
   author:
-    name: "Sandyマン"
-    title: "Sandyマンのブログ"
-    description: "プログラミングから競馬までなんでも書いてます。プログラミングはPythonやJavaScript中心にやってます。"
-    avatar: "/images/logomark.png"
+    name: "Sandyマンのブログ"
+    description: "Linuxやフロントエンド関係の記事を書いています。更新頻度はカスです。"
+    avatar: "/images/sandyman.png"
     social:
       - name: "GitHub"
         url: "https://github.com/SuperSandyman"
@@ -97,6 +121,8 @@ params:
       - name: "YouTube"
         url: "https://youtube.com/@sandyman_linux"
         icon: "youtube"
+      - name: "Zenn"
+        url: "https://zenn.dev/sandyman"
 
   # UI Components Control
   showThemeSwitch: true
@@ -116,37 +142,9 @@ params:
     default:
       name: "Default"
       order: 1
-    claude:
-      name: "Claude"
-      order: 2
-    bumblebee:
-      name: "Bumblebee"
-      order: 3
-    emerald:
-      name: "Emerald"
-      order: 4
     nord:
       name: "Nord"
-      order: 5
-    sunset:
-      name: "Sunset"
-      order: 6
-    abyss:
-      name: "Abyss"
-      order: 7
-    dracula:
-      name: "Dracula"
-      order: 8
-    amethyst:
-      name: "Amethyst"
-      order: 9
-    slate:
-      name: "Slate"
-      order: 10
-    twitter:
-      name: "Twitter"
-      order: 11
-
+      order: 2
 
   home:
     recentPostsCount: 8
@@ -160,31 +158,13 @@ params:
     relatedPostsCount: 3
   
     license:
-      show: true
-      author: "Sandyマン"
-      name: "CC BY-NC-SA 4.0"
-      description: "この記事はクリエイティブ・コモンズ 表示-非営利-継承 4.0 国際ライセンスの下に提供されています。"
-      url: "https://creativecommons.org/licenses/by-nc-sa/4.0/"
-      displayName: "CC BY-NC-SA 4.0"
+      show: false
 
   # comments
   comments:
     enabled: false
     # giscus, disqus, utterances, waline, artalk, twikoo
     system: "giscus"
-
-    giscus:
-      repo: "tom2almighty/hugo-narrow-giscus"
-      repoId: "R_kgDOO2gwLg"
-      category: "General"
-      categoryId: "DIC_kwDOO2gwLs4CrEaf"
-      mapping: "pathname"
-      strict: "0"
-      reactionsEnabled: "1"
-      emitMetadata: "0"
-      inputPosition: "bottom"
-      theme: "preferred_color_scheme"
-      lang: "en"
 
     disqus:
       shortname: ""
@@ -219,7 +199,7 @@ params:
 
 
   analytics:
-    enabled: false
+    enabled: true
     baidu:
       enabled: false
       id: "your-baidu-analytics-id"
@@ -227,8 +207,8 @@ params:
       enabled: false
       id: "your-clarity-analytics-id"
     google:
-      enabled: false
-      id: "your-google-analytics-id"
+      enabled: true
+      id: "G-8S0XGNJ553"
     umami: 
       enabled: false
       id: "your-umami-website-id"
@@ -318,18 +298,12 @@ markup:
       strikethrough: false 
   highlight:
     codeFences: true
-    guessSyntax: false
-    lineNos: false
+    guessSyntax: true
+    lineNos: true
     lineNumbersInTable: false # Set to false
     noClasses: false
     style: github # No need to change
-    tabWidth: 2
-
-
-
-
-
-
+    tabWidth: 4
 
 outputs:
   home: ["HTML", "RSS", "JSON", "WebAppManifest"]

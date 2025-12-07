@@ -4,16 +4,24 @@
     <title>コマンド on Sandyマンのブログ</title>
     <link>http://localhost:1313/tags/%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89/</link>
     <description>Recent content in コマンド on Sandyマンのブログ</description>
+    <image>
+      <title>Sandyマンのブログ</title>
+      <url>http://localhost:1313/images/opengraph-image.png</url>
+      <link>http://localhost:1313/images/opengraph-image.png</link>
+    </image>
     <generator>Hugo</generator>
-    <language>ja-jp</language>
-    <lastBuildDate>Wed, 14 Sep 2022 00:00:00 +0000</lastBuildDate>
-    <atom:link href="http://localhost:1313/tags/%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89/index.xml" rel="self" type="application/rss+xml" />
+    <language>ja-JP</language>
+    <managingEditor>Sandyマンのブログ</managingEditor>
+    <webMaster>Sandyマンのブログ</webMaster>
+    <lastBuildDate>Wed, 14 Sep 2022 00:00:00 +0000</lastBuildDate><atom:link href="http://localhost:1313/tags/%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>暇つぶしになる面白いLinuxのコマンド5選！友達に自慢できるかも！？</title>
-      <link>http://localhost:1313/posts/%E6%9A%87%E3%81%A4%E3%81%B6%E3%81%97%E3%81%AB%E3%81%AA%E3%82%8B%E9%9D%A2%E7%99%BD%E3%81%84linux%E3%81%AE%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%895%E9%81%B8%E5%8F%8B%E9%81%94%E3%81%AB%E8%87%AA%E6%85%A2%E3%81%A7%E3%81%8D%E3%82%8B%E3%81%8B%E3%82%82/</link>
+      <link>http://localhost:1313/posts/linux-funny-command/</link>
       <pubDate>Wed, 14 Sep 2022 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/posts/%E6%9A%87%E3%81%A4%E3%81%B6%E3%81%97%E3%81%AB%E3%81%AA%E3%82%8B%E9%9D%A2%E7%99%BD%E3%81%84linux%E3%81%AE%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%895%E9%81%B8%E5%8F%8B%E9%81%94%E3%81%AB%E8%87%AA%E6%85%A2%E3%81%A7%E3%81%8D%E3%82%8B%E3%81%8B%E3%82%82/</guid>
+      <author>Sandyマンのブログ</author>
+      <guid>http://localhost:1313/posts/linux-funny-command/</guid>
       <description>皆さんこんにちは！Sandyマンです！いきなりですが、今暇ですか？私は暇です（？？？）そん</description>
     </item>
+    
   </channel>
 </rss>
