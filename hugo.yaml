@@ -15,7 +15,7 @@ languages:
 hasCJKLanguage: true
 enableEmoji: true
 enableRobotsTXT: true
-enableGitInfo: true
+enableGitInfo: false
 
 # Sitemap configuration for SEO
 sitemap:
